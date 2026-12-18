@@ -1,0 +1,12 @@
+ack_o
+inta_o
+mosi_o
+sck_o
+dat_o[7]
+dat_o[6]
+dat_o[5]
+dat_o[4]
+dat_o[3]
+dat_o[2]
+dat_o[1]
+dat_o[0]

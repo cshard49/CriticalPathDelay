@@ -1,0 +1,9312 @@
+_c01da67417560000_p_Instance
+input_pin
+_305_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_305_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_305_/B ^ 0.31:0.31 v 0.13:0.13
+
+output_pin
+_305_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.17:0.17
+  v -> v 0.25:0.25
+
+_301ea67417560000_p_Instance
+input_pin
+_306_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_306_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_306_/B ^ 0.08:0.08 v 0.05:0.05
+
+output_pin
+_306_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.22:0.22
+
+_a01ea67417560000_p_Instance
+input_pin
+_307_/A ^ 0.30:0.30 v 0.14:0.14
+
+output_pin
+_307_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.18:0.18
+
+input_pin
+_307_/B ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_307_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.15:0.15
+
+input_pin
+_307_/C ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_307_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_101fa67417560000_p_Instance
+input_pin
+_308_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_308_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_308_/B ^ 0.31:0.31 v 0.13:0.13
+
+output_pin
+_308_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.17:0.17
+  v -> v 0.25:0.25
+
+_801fa67417560000_p_Instance
+input_pin
+_309_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_309_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_309_/B ^ 0.08:0.08 v 0.05:0.05
+
+output_pin
+_309_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.22:0.22
+
+_f01fa67417560000_p_Instance
+input_pin
+_310_/A ^ 0.30:0.30 v 0.14:0.14
+
+output_pin
+_310_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.18:0.18
+
+input_pin
+_310_/B ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_310_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.15:0.15
+
+input_pin
+_310_/C ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_310_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_6020a67417560000_p_Instance
+input_pin
+_311_/A ^ 0.35:0.35 v 0.16:0.16
+
+output_pin
+_311_/X ^ 0.30:0.30 v 0.14:0.14
+
+A -> X combinational
+  ^ -> ^ 0.31:0.31
+  v -> v 0.23:0.23
+
+_d020a67417560000_p_Instance
+input_pin
+_312_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_312_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_312_/B ^ 0.31:0.31 v 0.13:0.13
+
+output_pin
+_312_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.17:0.17
+  v -> v 0.25:0.25
+
+_4021a67417560000_p_Instance
+input_pin
+_313_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_313_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_313_/B ^ 0.08:0.08 v 0.05:0.05
+
+output_pin
+_313_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.22:0.22
+
+_b021a67417560000_p_Instance
+input_pin
+_314_/A ^ 0.30:0.30 v 0.14:0.14
+
+output_pin
+_314_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.18:0.18
+
+input_pin
+_314_/B ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_314_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.15:0.15
+
+input_pin
+_314_/C ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_314_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_2022a67417560000_p_Instance
+input_pin
+_315_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_315_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_315_/B ^ 0.31:0.31 v 0.13:0.13
+
+output_pin
+_315_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.17:0.17
+  v -> v 0.25:0.25
+
+_9022a67417560000_p_Instance
+input_pin
+_316_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_316_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_316_/B ^ 0.08:0.08 v 0.05:0.05
+
+output_pin
+_316_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.22:0.22
+
+_0023a67417560000_p_Instance
+input_pin
+_317_/A ^ 0.30:0.30 v 0.14:0.14
+
+output_pin
+_317_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.18:0.18
+
+input_pin
+_317_/B ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_317_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.15:0.15
+
+input_pin
+_317_/C ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_317_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_7023a67417560000_p_Instance
+input_pin
+_318_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_318_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_318_/B ^ 0.31:0.31 v 0.13:0.13
+
+output_pin
+_318_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.17:0.17
+  v -> v 0.25:0.25
+
+_e023a67417560000_p_Instance
+input_pin
+_319_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_319_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_319_/B ^ 0.08:0.08 v 0.05:0.05
+
+output_pin
+_319_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.22:0.22
+
+_5024a67417560000_p_Instance
+input_pin
+_320_/A ^ 0.30:0.30 v 0.14:0.14
+
+output_pin
+_320_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.18:0.18
+
+input_pin
+_320_/B ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_320_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.15:0.15
+
+input_pin
+_320_/C ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_320_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_c024a67417560000_p_Instance
+input_pin
+_321_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_321_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_321_/B ^ 0.09:0.09 v 0.04:0.05
+
+output_pin
+_321_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.21:0.22
+
+_3025a67417560000_p_Instance
+input_pin
+_322_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_322_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_322_/B ^ 0.07:0.07 v 0.11:0.11
+
+output_pin
+_322_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.24:0.24
+
+_a025a67417560000_p_Instance
+input_pin
+_323_/A ^ 0.30:0.30 v 0.14:0.14
+
+output_pin
+_323_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.18:0.18
+
+input_pin
+_323_/B ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_323_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.15:0.15
+
+input_pin
+_323_/C ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_323_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_1026a67417560000_p_Instance
+input_pin
+_324_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_324_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_324_/B ^ 0.09:0.09 v 0.04:0.05
+
+output_pin
+_324_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.21:0.22
+
+_8026a67417560000_p_Instance
+input_pin
+_325_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_325_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_325_/B ^ 0.07:0.07 v 0.11:0.11
+
+output_pin
+_325_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.24:0.24
+
+_f026a67417560000_p_Instance
+input_pin
+_326_/A ^ 0.30:0.30 v 0.14:0.14
+
+output_pin
+_326_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.18:0.18
+
+input_pin
+_326_/B ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_326_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.15:0.15
+
+input_pin
+_326_/C ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_326_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_6027a67417560000_p_Instance
+input_pin
+_327_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_327_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_327_/B ^ 0.09:0.09 v 0.04:0.05
+
+output_pin
+_327_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.21:0.22
+
+_d027a67417560000_p_Instance
+input_pin
+_328_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_328_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_328_/B ^ 0.07:0.07 v 0.11:0.11
+
+output_pin
+_328_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.24:0.24
+
+_4028a67417560000_p_Instance
+input_pin
+_329_/A ^ 0.30:0.30 v 0.14:0.14
+
+output_pin
+_329_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.18:0.18
+
+input_pin
+_329_/B ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_329_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.15:0.15
+
+input_pin
+_329_/C ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_329_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_b028a67417560000_p_Instance
+input_pin
+_330_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_330_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_330_/B ^ 0.09:0.09 v 0.04:0.05
+
+output_pin
+_330_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.21:0.22
+
+_2029a67417560000_p_Instance
+input_pin
+_331_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_331_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_331_/B ^ 0.07:0.07 v 0.11:0.11
+
+output_pin
+_331_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.24:0.24
+
+_9029a67417560000_p_Instance
+input_pin
+_332_/A ^ 0.30:0.30 v 0.14:0.14
+
+output_pin
+_332_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.18:0.18
+
+input_pin
+_332_/B ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_332_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.15:0.15
+
+input_pin
+_332_/C ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_332_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_002aa67417560000_p_Instance
+input_pin
+_333_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_333_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_333_/B ^ 0.09:0.09 v 0.04:0.05
+
+output_pin
+_333_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.21:0.22
+
+_702aa67417560000_p_Instance
+input_pin
+_334_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_334_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_334_/B ^ 0.07:0.07 v 0.11:0.11
+
+output_pin
+_334_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.24:0.24
+
+_e02aa67417560000_p_Instance
+input_pin
+_335_/A ^ 0.30:0.30 v 0.14:0.14
+
+output_pin
+_335_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.18:0.18
+
+input_pin
+_335_/B ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_335_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.15:0.15
+
+input_pin
+_335_/C ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_335_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_502ba67417560000_p_Instance
+input_pin
+_336_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_336_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_336_/B ^ 0.09:0.09 v 0.04:0.05
+
+output_pin
+_336_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.21:0.22
+
+_c02ba67417560000_p_Instance
+input_pin
+_337_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_337_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_337_/B ^ 0.07:0.07 v 0.11:0.11
+
+output_pin
+_337_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.24:0.24
+
+_302ca67417560000_p_Instance
+input_pin
+_338_/A ^ 0.30:0.30 v 0.14:0.14
+
+output_pin
+_338_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.18:0.18
+
+input_pin
+_338_/B ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_338_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.15:0.15
+
+input_pin
+_338_/C ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_338_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_a02ca67417560000_p_Instance
+input_pin
+_339_/A ^ 0.10:0.10 v 0.06:0.06
+
+output_pin
+_339_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.12:0.12
+  v -> v 0.24:0.24
+
+input_pin
+_339_/B ^ 0.09:0.09 v 0.05:0.05
+
+output_pin
+_339_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.22:0.22
+
+_102da67417560000_p_Instance
+input_pin
+_340_/A ^ 0.03:0.03 v 0.03:0.03
+
+output_pin
+_340_/X ^ 0.08:0.08 v 0.04:0.05
+
+A -> X combinational
+  ^ -> ^ 0.19:0.19
+  v -> v 0.16:0.16
+
+input_pin
+_340_/B ^ 0.10:0.10 v 0.05:0.05
+
+output_pin
+_340_/X ^ 0.08:0.08 v 0.04:0.05
+
+B -> X combinational
+  ^ -> ^ 0.22:0.22
+  v -> v 0.19:0.19
+
+input_pin
+_340_/C ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_340_/X ^ 0.08:0.08 v 0.04:0.05
+
+C -> X combinational
+  ^ -> ^ 0.21:0.21
+  v -> v 0.19:0.19
+
+_802da67417560000_p_Instance
+input_pin
+_341_/A ^ 0.08:0.08 v 0.04:0.05
+
+output_pin
+_341_/X ^ 0.31:0.31 v 0.13:0.13
+
+A -> X combinational
+  ^ -> ^ 0.27:0.27
+  v -> v 0.17:0.17
+
+_f02da67417560000_p_Instance
+input_pin
+_342_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_342_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_342_/B ^ 0.31:0.31 v 0.13:0.13
+
+output_pin
+_342_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.17:0.17
+  v -> v 0.25:0.25
+
+_602ea67417560000_p_Instance
+input_pin
+_343_/A1 ^ 0.03:0.03 v 0.02:0.02
+
+output_pin
+_343_/X ^ 0.06:0.07 v 0.07:0.07
+
+A1 -> X combinational
+  ^ -> ^ 0.14:0.14
+  v -> v 0.33:0.33
+
+input_pin
+_343_/A2 ^ 0.02:0.02 v 0.02:0.02
+
+output_pin
+_343_/X ^ 0.06:0.07 v 0.07:0.07
+
+A2 -> X combinational
+  ^ -> ^ 0.14:0.14
+  v -> v 0.34:0.34
+
+input_pin
+_343_/B1 ^ 0.11:0.11 v 0.06:0.06
+
+output_pin
+_343_/X ^ 0.06:0.07 v 0.07:0.07
+
+B1 -> X combinational
+  ^ -> ^ 0.14:0.14
+  v -> v 0.33:0.33
+
+input_pin
+_343_/C1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_343_/X ^ 0.06:0.07 v 0.07:0.07
+
+C1 -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.28:0.28
+
+_d02ea67417560000_p_Instance
+input_pin
+_344_/A ^ 0.06:0.07 v 0.07:0.07
+
+output_pin
+_344_/X ^ 0.31:0.31 v 0.13:0.13
+
+A -> X combinational
+  ^ -> ^ 0.27:0.27
+  v -> v 0.18:0.18
+
+_402fa67417560000_p_Instance
+input_pin
+_345_/A ^ 0.03:0.03 v 0.03:0.03
+
+output_pin
+_345_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.09:0.09
+  v -> v 0.23:0.23
+
+input_pin
+_345_/B ^ 0.31:0.31 v 0.13:0.13
+
+output_pin
+_345_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.17:0.17
+  v -> v 0.25:0.25
+
+_b02fa67417560000_p_Instance
+input_pin
+_346_/A ^ 0.30:0.30 v 0.14:0.14
+
+output_pin
+_346_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.18:0.18
+
+input_pin
+_346_/B ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_346_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.15:0.15
+
+input_pin
+_346_/C ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_346_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_2030a67417560000_p_Instance
+input_pin
+_347_/A ^ 0.35:0.35 v 0.16:0.16
+
+output_pin
+_347_/X ^ 0.30:0.30 v 0.14:0.14
+
+A -> X combinational
+  ^ -> ^ 0.31:0.31
+  v -> v 0.23:0.23
+
+_9030a67417560000_p_Instance
+input_pin
+_348_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_348_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_348_/B ^ 0.31:0.31 v 0.13:0.13
+
+output_pin
+_348_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.17:0.17
+  v -> v 0.25:0.25
+
+_0031a67417560000_p_Instance
+input_pin
+_349_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_349_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_349_/B ^ 0.31:0.31 v 0.13:0.13
+
+output_pin
+_349_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.17:0.17
+  v -> v 0.25:0.25
+
+_7031a67417560000_p_Instance
+input_pin
+_350_/A ^ 0.30:0.30 v 0.14:0.14
+
+output_pin
+_350_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.18:0.18
+
+input_pin
+_350_/B ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_350_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.15:0.15
+
+input_pin
+_350_/C ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_350_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_e031a67417560000_p_Instance
+input_pin
+_351_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_351_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_351_/B ^ 0.31:0.31 v 0.13:0.13
+
+output_pin
+_351_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.17:0.17
+  v -> v 0.25:0.25
+
+_5032a67417560000_p_Instance
+input_pin
+_352_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_352_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_352_/B ^ 0.31:0.31 v 0.13:0.13
+
+output_pin
+_352_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.17:0.17
+  v -> v 0.25:0.25
+
+_c032a67417560000_p_Instance
+input_pin
+_353_/A ^ 0.30:0.30 v 0.14:0.14
+
+output_pin
+_353_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.18:0.18
+
+input_pin
+_353_/B ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_353_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.15:0.15
+
+input_pin
+_353_/C ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_353_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_3033a67417560000_p_Instance
+input_pin
+_354_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_354_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_354_/B ^ 0.31:0.31 v 0.13:0.13
+
+output_pin
+_354_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.17:0.17
+  v -> v 0.25:0.25
+
+_a033a67417560000_p_Instance
+input_pin
+_355_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_355_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_355_/B ^ 0.31:0.31 v 0.13:0.13
+
+output_pin
+_355_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.17:0.17
+  v -> v 0.25:0.25
+
+_1034a67417560000_p_Instance
+input_pin
+_356_/A ^ 0.30:0.30 v 0.14:0.14
+
+output_pin
+_356_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.18:0.18
+
+input_pin
+_356_/B ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_356_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.15:0.15
+
+input_pin
+_356_/C ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_356_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_8034a67417560000_p_Instance
+input_pin
+_357_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_357_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_357_/B ^ 0.31:0.31 v 0.13:0.13
+
+output_pin
+_357_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.17:0.17
+  v -> v 0.25:0.25
+
+_f034a67417560000_p_Instance
+input_pin
+_358_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_358_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_358_/B ^ 0.31:0.31 v 0.13:0.13
+
+output_pin
+_358_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.17:0.17
+  v -> v 0.25:0.25
+
+_6035a67417560000_p_Instance
+input_pin
+_359_/A ^ 0.30:0.30 v 0.14:0.14
+
+output_pin
+_359_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.18:0.18
+
+input_pin
+_359_/B ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_359_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.15:0.15
+
+input_pin
+_359_/C ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_359_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_d035a67417560000_p_Instance
+input_pin
+_360_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_360_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_360_/B ^ 0.31:0.31 v 0.13:0.13
+
+output_pin
+_360_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.17:0.17
+  v -> v 0.25:0.25
+
+_4036a67417560000_p_Instance
+input_pin
+_361_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_361_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_361_/B ^ 0.31:0.31 v 0.13:0.13
+
+output_pin
+_361_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.17:0.17
+  v -> v 0.25:0.25
+
+_b036a67417560000_p_Instance
+input_pin
+_362_/A ^ 0.30:0.30 v 0.14:0.14
+
+output_pin
+_362_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.18:0.18
+
+input_pin
+_362_/B ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_362_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.15:0.15
+
+input_pin
+_362_/C ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_362_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_2037a67417560000_p_Instance
+input_pin
+_363_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_363_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_363_/B ^ 0.31:0.31 v 0.13:0.13
+
+output_pin
+_363_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.17:0.17
+  v -> v 0.25:0.25
+
+_9037a67417560000_p_Instance
+input_pin
+_364_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_364_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_364_/B ^ 0.31:0.31 v 0.13:0.13
+
+output_pin
+_364_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.17:0.17
+  v -> v 0.25:0.25
+
+_0038a67417560000_p_Instance
+input_pin
+_365_/A ^ 0.30:0.30 v 0.14:0.14
+
+output_pin
+_365_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.18:0.18
+
+input_pin
+_365_/B ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_365_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.15:0.15
+
+input_pin
+_365_/C ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_365_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_7038a67417560000_p_Instance
+input_pin
+_366_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_366_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_366_/B ^ 0.31:0.31 v 0.13:0.13
+
+output_pin
+_366_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.17:0.17
+  v -> v 0.25:0.25
+
+_e038a67417560000_p_Instance
+input_pin
+_367_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_367_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_367_/B ^ 0.31:0.31 v 0.13:0.13
+
+output_pin
+_367_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.17:0.17
+  v -> v 0.25:0.25
+
+_5039a67417560000_p_Instance
+input_pin
+_368_/A ^ 0.30:0.30 v 0.14:0.14
+
+output_pin
+_368_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.18:0.18
+
+input_pin
+_368_/B ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_368_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.15:0.15
+
+input_pin
+_368_/C ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_368_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_c039a67417560000_p_Instance
+input_pin
+_369_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_369_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_369_/B ^ 0.31:0.31 v 0.13:0.13
+
+output_pin
+_369_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.17:0.17
+  v -> v 0.25:0.25
+
+_303aa67417560000_p_Instance
+input_pin
+_370_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_370_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_370_/B ^ 0.31:0.31 v 0.13:0.13
+
+output_pin
+_370_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.17:0.17
+  v -> v 0.25:0.25
+
+_a03aa67417560000_p_Instance
+input_pin
+_371_/A ^ 0.30:0.30 v 0.14:0.14
+
+output_pin
+_371_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.18:0.18
+
+input_pin
+_371_/B ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_371_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.15:0.15
+
+input_pin
+_371_/C ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_371_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_103ba67417560000_p_Instance
+input_pin
+_372_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_372_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_372_/B ^ 0.31:0.31 v 0.13:0.13
+
+output_pin
+_372_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.17:0.17
+  v -> v 0.25:0.25
+
+_803ba67417560000_p_Instance
+input_pin
+_373_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_373_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_373_/B ^ 0.31:0.31 v 0.13:0.13
+
+output_pin
+_373_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.17:0.17
+  v -> v 0.25:0.25
+
+_f03ba67417560000_p_Instance
+input_pin
+_374_/A ^ 0.30:0.30 v 0.14:0.14
+
+output_pin
+_374_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.18:0.18
+
+input_pin
+_374_/B ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_374_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.15:0.15
+
+input_pin
+_374_/C ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_374_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_603ca67417560000_p_Instance
+input_pin
+_375_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_375_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_375_/B ^ 0.08:0.08 v 0.04:0.05
+
+output_pin
+_375_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.21:0.22
+
+_d03ca67417560000_p_Instance
+input_pin
+_376_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_376_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_376_/B ^ 0.06:0.07 v 0.07:0.07
+
+output_pin
+_376_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.22:0.22
+
+_403da67417560000_p_Instance
+input_pin
+_377_/A ^ 0.30:0.30 v 0.14:0.14
+
+output_pin
+_377_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.18:0.18
+
+input_pin
+_377_/B ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_377_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.15:0.15
+
+input_pin
+_377_/C ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_377_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_b03da67417560000_p_Instance
+input_pin
+_378_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_378_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_378_/B ^ 0.08:0.08 v 0.04:0.05
+
+output_pin
+_378_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.21:0.22
+
+_203ea67417560000_p_Instance
+input_pin
+_379_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_379_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_379_/B ^ 0.06:0.07 v 0.07:0.07
+
+output_pin
+_379_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.22:0.22
+
+_903ea67417560000_p_Instance
+input_pin
+_380_/A ^ 0.32:0.32 v 0.15:0.15
+
+output_pin
+_380_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.18:0.18
+
+input_pin
+_380_/B ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_380_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.15:0.15
+
+input_pin
+_380_/C ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_380_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_003fa67417560000_p_Instance
+input_pin
+_381_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_381_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_381_/B ^ 0.08:0.08 v 0.04:0.05
+
+output_pin
+_381_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.21:0.22
+
+_703fa67417560000_p_Instance
+input_pin
+_382_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_382_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_382_/B ^ 0.06:0.07 v 0.07:0.07
+
+output_pin
+_382_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.22:0.22
+
+_e03fa67417560000_p_Instance
+input_pin
+_383_/A ^ 0.32:0.32 v 0.15:0.15
+
+output_pin
+_383_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.18:0.18
+
+input_pin
+_383_/B ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_383_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.15:0.15
+
+input_pin
+_383_/C ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_383_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_5040a67417560000_p_Instance
+input_pin
+_384_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_384_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_384_/B ^ 0.08:0.08 v 0.04:0.05
+
+output_pin
+_384_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.21:0.22
+
+_c040a67417560000_p_Instance
+input_pin
+_385_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_385_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_385_/B ^ 0.06:0.07 v 0.07:0.07
+
+output_pin
+_385_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.22:0.22
+
+_3041a67417560000_p_Instance
+input_pin
+_386_/A ^ 0.32:0.32 v 0.15:0.15
+
+output_pin
+_386_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.18:0.18
+
+input_pin
+_386_/B ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_386_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.15:0.15
+
+input_pin
+_386_/C ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_386_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_a041a67417560000_p_Instance
+input_pin
+_387_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_387_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_387_/B ^ 0.08:0.08 v 0.04:0.05
+
+output_pin
+_387_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.21:0.22
+
+_1042a67417560000_p_Instance
+input_pin
+_388_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_388_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_388_/B ^ 0.06:0.07 v 0.07:0.07
+
+output_pin
+_388_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.22:0.22
+
+_8042a67417560000_p_Instance
+input_pin
+_389_/A ^ 0.32:0.32 v 0.15:0.15
+
+output_pin
+_389_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.18:0.18
+
+input_pin
+_389_/B ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_389_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.15:0.15
+
+input_pin
+_389_/C ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_389_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_f042a67417560000_p_Instance
+input_pin
+_390_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_390_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_390_/B ^ 0.08:0.08 v 0.04:0.05
+
+output_pin
+_390_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.21:0.22
+
+_6043a67417560000_p_Instance
+input_pin
+_391_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_391_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_391_/B ^ 0.06:0.07 v 0.07:0.07
+
+output_pin
+_391_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.22:0.22
+
+_d043a67417560000_p_Instance
+input_pin
+_392_/A ^ 0.32:0.32 v 0.15:0.15
+
+output_pin
+_392_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.18:0.18
+
+input_pin
+_392_/B ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_392_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.15:0.15
+
+input_pin
+_392_/C ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_392_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_4044a67417560000_p_Instance
+input_pin
+_393_/A1 ^ 0.05:0.05 v 0.04:0.04
+
+output_pin
+_393_/Y ^ 0.08:0.13 v 0.04:0.09
+
+A1 -> Y combinational
+  ^ -> v 0.06:0.06
+  v -> ^ 0.15:0.15
+
+input_pin
+_393_/A2 ^ 0.11:0.11 v 0.05:0.05
+
+output_pin
+_393_/Y ^ 0.08:0.13 v 0.04:0.09
+
+A2 -> Y combinational
+  ^ -> v 0.06:0.06
+  v -> ^ 0.14:0.14
+
+input_pin
+_393_/B1 ^ 0.38:0.38 v 0.18:0.18
+
+output_pin
+_393_/Y ^ 0.08:0.13 v 0.04:0.09
+
+B1 -> Y combinational
+  ^ -> v 0.10:0.10
+  v -> ^ 0.11:0.11
+
+_b044a67417560000_p_Instance
+input_pin
+_394_/A ^ 0.13:0.13 v 0.06:0.06
+
+output_pin
+_394_/Y ^ 0.05:0.05 v 0.02:0.03
+
+A -> Y combinational
+  ^ -> v 0.04:0.04
+  v -> ^ 0.09:0.09
+
+input_pin
+_394_/B ^ 0.08:0.13 v 0.04:0.09
+
+output_pin
+_394_/Y ^ 0.05:0.05 v 0.02:0.03
+
+B -> Y combinational
+  ^ -> v 0.03:0.03
+  v -> ^ 0.06:0.08
+
+_2045a67417560000_p_Instance
+input_pin
+_395_/A ^ 0.37:0.37 v 0.17:0.17
+
+output_pin
+_395_/Y ^ 0.03:0.05 v 0.03:0.06
+
+A -> Y combinational
+  ^ -> v 0.05:0.05
+  v -> ^ 0.08:0.08
+
+input_pin
+_395_/B ^ 0.13:0.13 v 0.06:0.06
+
+output_pin
+_395_/Y ^ 0.03:0.05 v 0.03:0.06
+
+B -> Y combinational
+  ^ -> v 0.05:0.05
+  v -> ^ 0.06:0.06
+
+_9045a67417560000_p_Instance
+input_pin
+_396_/A ^ 0.37:0.37 v 0.17:0.17
+
+output_pin
+_396_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.19:0.19
+  v -> v 0.28:0.28
+
+input_pin
+_396_/B ^ 0.13:0.13 v 0.06:0.06
+
+output_pin
+_396_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.22:0.22
+
+_0046a67417560000_p_Instance
+input_pin
+_397_/A ^ 0.32:0.32 v 0.15:0.15
+
+output_pin
+_397_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.18:0.18
+
+input_pin
+_397_/B ^ 0.03:0.05 v 0.03:0.06
+
+output_pin
+_397_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.16
+  v -> v 0.15:0.16
+
+input_pin
+_397_/C ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_397_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_7046a67417560000_p_Instance
+input_pin
+_398_/A ^ 0.37:0.37 v 0.17:0.17
+
+output_pin
+_398_/X ^ 0.07:0.08 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.28:0.28
+  v -> v 0.22:0.22
+
+input_pin
+_398_/B ^ 0.25:0.25 v 0.11:0.11
+
+output_pin
+_398_/X ^ 0.07:0.08 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.25:0.25
+  v -> v 0.21:0.21
+
+input_pin
+_398_/C ^ 0.13:0.13 v 0.06:0.06
+
+output_pin
+_398_/X ^ 0.07:0.08 v 0.04:0.04
+
+C -> X combinational
+  ^ -> ^ 0.22:0.22
+  v -> v 0.20:0.20
+
+_e046a67417560000_p_Instance
+input_pin
+_399_/A1 ^ 0.37:0.37 v 0.17:0.17
+
+output_pin
+_399_/Y ^ 0.11:0.12 v 0.04:0.08
+
+A1 -> Y combinational
+  ^ -> v 0.10:0.10
+  v -> ^ 0.18:0.18
+
+input_pin
+_399_/A2 ^ 0.13:0.13 v 0.06:0.06
+
+output_pin
+_399_/Y ^ 0.11:0.12 v 0.04:0.08
+
+A2 -> Y combinational
+  ^ -> v 0.07:0.07
+  v -> ^ 0.16:0.16
+
+input_pin
+_399_/B1 ^ 0.25:0.25 v 0.11:0.11
+
+output_pin
+_399_/Y ^ 0.11:0.12 v 0.04:0.08
+
+B1 -> Y combinational
+  ^ -> v 0.05:0.05
+  v -> ^ 0.15:0.15
+
+_5047a67417560000_p_Instance
+input_pin
+_400_/A ^ 0.06:0.06 v 0.07:0.07
+
+output_pin
+_400_/Y ^ 0.09:0.10 v 0.02:0.03
+
+A -> Y combinational
+  ^ -> v 0.04:0.04
+  v -> ^ 0.16:0.16
+
+input_pin
+_400_/B ^ 0.07:0.08 v 0.04:0.04
+
+output_pin
+_400_/Y ^ 0.09:0.10 v 0.02:0.03
+
+B -> Y combinational
+  ^ -> v 0.04:0.04
+  v -> ^ 0.13:0.13
+
+input_pin
+_400_/C ^ 0.11:0.12 v 0.04:0.08
+
+output_pin
+_400_/Y ^ 0.09:0.10 v 0.02:0.03
+
+C -> Y combinational
+  ^ -> v 0.04:0.04
+  v -> ^ 0.08:0.10
+
+_c047a67417560000_p_Instance
+input_pin
+_401_/A1 ^ 0.06:0.06 v 0.04:0.04
+
+output_pin
+_401_/X ^ 0.02:0.03 v 0.02:0.03
+
+A1 -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.20:0.20
+
+input_pin
+_401_/A2 ^ 0.07:0.08 v 0.04:0.04
+
+output_pin
+_401_/X ^ 0.02:0.03 v 0.02:0.03
+
+A2 -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.18:0.18
+
+input_pin
+_401_/B1 ^ 0.11:0.18 v 0.03:0.13
+
+output_pin
+_401_/X ^ 0.02:0.03 v 0.02:0.03
+
+B1 -> X combinational
+  ^ -> ^ 0.12:0.14
+  v -> v 0.10:0.14
+
+_3048a67417560000_p_Instance
+input_pin
+_402_/A ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_402_/X ^ 0.45:0.45 v 0.20:0.20
+
+A -> X combinational
+  ^ -> ^ 0.34:0.34
+  v -> v 0.21:0.21
+
+_a048a67417560000_p_Instance
+input_pin
+_403_/A ^ 0.45:0.45 v 0.20:0.20
+
+output_pin
+_403_/Y ^ 0.09:0.09 v 0.09:0.09
+
+A -> Y combinational
+  ^ -> v 0.08:0.08
+  v -> ^ 0.14:0.14
+
+_1049a67417560000_p_Instance
+input_pin
+_404_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_404_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.12:0.12
+  v -> v 0.13:0.13
+
+input_pin
+_404_/B ^ 0.45:0.45 v 0.20:0.20
+
+output_pin
+_404_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.22:0.22
+  v -> v 0.22:0.22
+
+_8049a67417560000_p_Instance
+input_pin
+_405_/A1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_405_/X ^ 0.01:0.02 v 0.02:0.02
+
+A1 -> X combinational
+  ^ -> ^ 0.09:0.09
+  v -> v 0.17:0.17
+
+input_pin
+_405_/A2 ^ 0.09:0.09 v 0.09:0.09
+
+output_pin
+_405_/X ^ 0.01:0.02 v 0.02:0.02
+
+A2 -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.21:0.21
+
+input_pin
+_405_/B1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_405_/X ^ 0.01:0.02 v 0.02:0.02
+
+B1 -> X combinational
+  ^ -> ^ 0.06:0.07
+  v -> v 0.16:0.16
+
+_f049a67417560000_p_Instance
+input_pin
+_406_/A ^ 0.45:0.45 v 0.20:0.20
+
+output_pin
+_406_/X ^ 0.04:0.05 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.20:0.20
+
+input_pin
+_406_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_406_/X ^ 0.04:0.05 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.14:0.14
+
+_604aa67417560000_p_Instance
+input_pin
+_407_/A1 ^ 0.09:0.09 v 0.09:0.09
+
+output_pin
+_407_/X ^ 0.01:0.02 v 0.02:0.02
+
+A1 -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.20:0.20
+
+input_pin
+_407_/A2 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_407_/X ^ 0.01:0.02 v 0.02:0.02
+
+A2 -> X combinational
+  ^ -> ^ 0.09:0.09
+  v -> v 0.19:0.19
+
+input_pin
+_407_/B1 ^ 0.04:0.05 v 0.03:0.03
+
+output_pin
+_407_/X ^ 0.01:0.02 v 0.02:0.02
+
+B1 -> X combinational
+  ^ -> ^ 0.06:0.07
+  v -> v 0.16:0.16
+
+_d04aa67417560000_p_Instance
+input_pin
+_408_/A ^ 0.45:0.45 v 0.20:0.20
+
+output_pin
+_408_/X ^ 0.04:0.05 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.20:0.20
+
+input_pin
+_408_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_408_/X ^ 0.04:0.05 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.14:0.14
+
+_404ba67417560000_p_Instance
+input_pin
+_409_/A1 ^ 0.09:0.09 v 0.09:0.09
+
+output_pin
+_409_/X ^ 0.01:0.02 v 0.02:0.02
+
+A1 -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.20:0.20
+
+input_pin
+_409_/A2 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_409_/X ^ 0.01:0.02 v 0.02:0.02
+
+A2 -> X combinational
+  ^ -> ^ 0.09:0.09
+  v -> v 0.19:0.19
+
+input_pin
+_409_/B1 ^ 0.04:0.05 v 0.03:0.03
+
+output_pin
+_409_/X ^ 0.01:0.02 v 0.02:0.02
+
+B1 -> X combinational
+  ^ -> ^ 0.06:0.07
+  v -> v 0.16:0.16
+
+_b04ba67417560000_p_Instance
+input_pin
+_410_/A ^ 0.45:0.45 v 0.20:0.20
+
+output_pin
+_410_/X ^ 0.04:0.05 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.20:0.20
+
+input_pin
+_410_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_410_/X ^ 0.04:0.05 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.14:0.14
+
+_204ca67417560000_p_Instance
+input_pin
+_411_/A1 ^ 0.09:0.09 v 0.09:0.09
+
+output_pin
+_411_/X ^ 0.01:0.02 v 0.02:0.02
+
+A1 -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.20:0.20
+
+input_pin
+_411_/A2 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_411_/X ^ 0.01:0.02 v 0.02:0.02
+
+A2 -> X combinational
+  ^ -> ^ 0.09:0.09
+  v -> v 0.19:0.19
+
+input_pin
+_411_/B1 ^ 0.04:0.05 v 0.03:0.03
+
+output_pin
+_411_/X ^ 0.01:0.02 v 0.02:0.02
+
+B1 -> X combinational
+  ^ -> ^ 0.06:0.07
+  v -> v 0.16:0.16
+
+_904ca67417560000_p_Instance
+input_pin
+_412_/A ^ 0.45:0.45 v 0.20:0.20
+
+output_pin
+_412_/X ^ 0.04:0.05 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.20:0.20
+
+input_pin
+_412_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_412_/X ^ 0.04:0.05 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.14:0.14
+
+_004da67417560000_p_Instance
+input_pin
+_413_/A1 ^ 0.09:0.09 v 0.09:0.09
+
+output_pin
+_413_/X ^ 0.01:0.02 v 0.02:0.02
+
+A1 -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.20:0.20
+
+input_pin
+_413_/A2 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_413_/X ^ 0.01:0.02 v 0.02:0.02
+
+A2 -> X combinational
+  ^ -> ^ 0.09:0.09
+  v -> v 0.19:0.19
+
+input_pin
+_413_/B1 ^ 0.04:0.05 v 0.03:0.03
+
+output_pin
+_413_/X ^ 0.01:0.02 v 0.02:0.02
+
+B1 -> X combinational
+  ^ -> ^ 0.06:0.07
+  v -> v 0.16:0.16
+
+_704da67417560000_p_Instance
+input_pin
+_414_/A ^ 0.45:0.45 v 0.20:0.20
+
+output_pin
+_414_/X ^ 0.04:0.05 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.20:0.20
+
+input_pin
+_414_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_414_/X ^ 0.04:0.05 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.14:0.14
+
+_e04da67417560000_p_Instance
+input_pin
+_415_/A1 ^ 0.09:0.09 v 0.09:0.09
+
+output_pin
+_415_/X ^ 0.01:0.02 v 0.02:0.02
+
+A1 -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.20:0.20
+
+input_pin
+_415_/A2 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_415_/X ^ 0.01:0.02 v 0.02:0.02
+
+A2 -> X combinational
+  ^ -> ^ 0.09:0.09
+  v -> v 0.19:0.19
+
+input_pin
+_415_/B1 ^ 0.04:0.05 v 0.03:0.03
+
+output_pin
+_415_/X ^ 0.01:0.02 v 0.02:0.02
+
+B1 -> X combinational
+  ^ -> ^ 0.06:0.07
+  v -> v 0.16:0.16
+
+_504ea67417560000_p_Instance
+input_pin
+_416_/A ^ 0.45:0.45 v 0.20:0.20
+
+output_pin
+_416_/X ^ 0.04:0.05 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.20:0.20
+
+input_pin
+_416_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_416_/X ^ 0.04:0.05 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.14:0.14
+
+_c04ea67417560000_p_Instance
+input_pin
+_417_/A1 ^ 0.09:0.09 v 0.09:0.09
+
+output_pin
+_417_/X ^ 0.01:0.02 v 0.02:0.02
+
+A1 -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.20:0.20
+
+input_pin
+_417_/A2 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_417_/X ^ 0.01:0.02 v 0.02:0.02
+
+A2 -> X combinational
+  ^ -> ^ 0.09:0.09
+  v -> v 0.19:0.19
+
+input_pin
+_417_/B1 ^ 0.04:0.05 v 0.03:0.03
+
+output_pin
+_417_/X ^ 0.01:0.02 v 0.02:0.02
+
+B1 -> X combinational
+  ^ -> ^ 0.06:0.07
+  v -> v 0.16:0.16
+
+_304fa67417560000_p_Instance
+input_pin
+_418_/A ^ 0.45:0.45 v 0.20:0.20
+
+output_pin
+_418_/X ^ 0.04:0.05 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.20:0.20
+
+input_pin
+_418_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_418_/X ^ 0.04:0.05 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.14:0.14
+
+_a04fa67417560000_p_Instance
+input_pin
+_419_/A1 ^ 0.09:0.09 v 0.09:0.09
+
+output_pin
+_419_/X ^ 0.01:0.02 v 0.02:0.02
+
+A1 -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.20:0.20
+
+input_pin
+_419_/A2 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_419_/X ^ 0.01:0.02 v 0.02:0.02
+
+A2 -> X combinational
+  ^ -> ^ 0.09:0.09
+  v -> v 0.19:0.19
+
+input_pin
+_419_/B1 ^ 0.04:0.05 v 0.03:0.03
+
+output_pin
+_419_/X ^ 0.01:0.02 v 0.02:0.02
+
+B1 -> X combinational
+  ^ -> ^ 0.06:0.07
+  v -> v 0.16:0.16
+
+_1050a67417560000_p_Instance
+input_pin
+_420_/A ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_420_/X ^ 0.28:0.28 v 0.13:0.13
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.15:0.15
+
+_8050a67417560000_p_Instance
+input_pin
+_421_/A0 ^ 0.05:0.05 v 0.04:0.04
+
+output_pin
+_421_/X ^ 0.06:0.07 v 0.11:0.11
+
+A0 -> X combinational
+  ^ -> ^ 0.29:0.29
+  v -> v 0.59:0.59
+
+input_pin
+_421_/A1 ^ 0.05:0.05 v 0.04:0.04
+
+output_pin
+_421_/X ^ 0.06:0.07 v 0.11:0.11
+
+A1 -> X combinational
+  ^ -> ^ 0.29:0.29
+  v -> v 0.58:0.58
+
+input_pin
+_421_/A2 ^ 0.05:0.05 v 0.04:0.04
+
+output_pin
+_421_/X ^ 0.06:0.07 v 0.11:0.11
+
+A2 -> X combinational
+  ^ -> ^ 0.29:0.29
+  v -> v 0.59:0.59
+
+input_pin
+_421_/A3 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_421_/X ^ 0.06:0.07 v 0.11:0.11
+
+A3 -> X combinational
+  ^ -> ^ 0.29:0.29
+  v -> v 0.59:0.59
+
+input_pin
+_421_/S0 ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_421_/X ^ 0.06:0.07 v 0.11:0.11
+
+S0 -> X combinational
+  ^ -> v 0.60:0.60
+  v -> ^ 0.37:0.37
+S0 -> X combinational
+  ^ -> ^ 0.26:0.26
+  v -> v 0.54:0.54
+
+input_pin
+_421_/S1 ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_421_/X ^ 0.06:0.07 v 0.11:0.11
+
+S1 -> X combinational
+  ^ -> v 0.39:0.39
+  v -> ^ 0.25:0.25
+S1 -> X combinational
+  ^ -> ^ 0.22:0.22
+  v -> v 0.39:0.39
+
+_f050a67417560000_p_Instance
+input_pin
+_422_/A ^ 0.28:0.28 v 0.13:0.13
+
+output_pin
+_422_/Y ^ 0.03:0.03 v 0.04:0.04
+
+A -> Y combinational
+  ^ -> v 0.02:0.02
+  v -> ^ 0.06:0.06
+
+_6051a67417560000_p_Instance
+input_pin
+_423_/A0 ^ 0.05:0.05 v 0.04:0.04
+
+output_pin
+_423_/X ^ 0.06:0.06 v 0.10:0.11
+
+A0 -> X combinational
+  ^ -> ^ 0.27:0.27
+  v -> v 0.57:0.57
+
+input_pin
+_423_/A1 ^ 0.05:0.05 v 0.04:0.04
+
+output_pin
+_423_/X ^ 0.06:0.06 v 0.10:0.11
+
+A1 -> X combinational
+  ^ -> ^ 0.28:0.28
+  v -> v 0.56:0.56
+
+input_pin
+_423_/A2 ^ 0.05:0.05 v 0.04:0.04
+
+output_pin
+_423_/X ^ 0.06:0.06 v 0.10:0.11
+
+A2 -> X combinational
+  ^ -> ^ 0.27:0.27
+  v -> v 0.57:0.57
+
+input_pin
+_423_/A3 ^ 0.05:0.05 v 0.04:0.04
+
+output_pin
+_423_/X ^ 0.06:0.06 v 0.10:0.11
+
+A3 -> X combinational
+  ^ -> ^ 0.27:0.27
+  v -> v 0.58:0.58
+
+input_pin
+_423_/S0 ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_423_/X ^ 0.06:0.06 v 0.10:0.11
+
+S0 -> X combinational
+  ^ -> v 0.59:0.59
+  v -> ^ 0.36:0.36
+S0 -> X combinational
+  ^ -> ^ 0.25:0.25
+  v -> v 0.52:0.52
+
+input_pin
+_423_/S1 ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_423_/X ^ 0.06:0.06 v 0.10:0.11
+
+S1 -> X combinational
+  ^ -> v 0.38:0.38
+  v -> ^ 0.24:0.24
+S1 -> X combinational
+  ^ -> ^ 0.21:0.21
+  v -> v 0.38:0.38
+
+_d051a67417560000_p_Instance
+input_pin
+_424_/A ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_424_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.12:0.12
+  v -> v 0.13:0.13
+
+input_pin
+_424_/B ^ 0.06:0.06 v 0.10:0.11
+
+output_pin
+_424_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.18:0.18
+
+_4052a67417560000_p_Instance
+input_pin
+_425_/A1 ^ 0.28:0.28 v 0.13:0.13
+
+output_pin
+_425_/X ^ 0.02:0.03 v 0.03:0.03
+
+A1 -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.22:0.22
+
+input_pin
+_425_/A2 ^ 0.06:0.07 v 0.11:0.11
+
+output_pin
+_425_/X ^ 0.02:0.03 v 0.03:0.03
+
+A2 -> X combinational
+  ^ -> ^ 0.10:0.11
+  v -> v 0.22:0.23
+
+input_pin
+_425_/B1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_425_/X ^ 0.02:0.03 v 0.03:0.03
+
+B1 -> X combinational
+  ^ -> ^ 0.07:0.07
+  v -> v 0.16:0.16
+
+_b052a67417560000_p_Instance
+input_pin
+_426_/A ^ 0.07:0.07 v 0.05:0.05
+
+output_pin
+_426_/Y ^ 0.02:0.02 v 0.02:0.02
+
+A -> Y combinational
+  ^ -> v 0.02:0.02
+  v -> ^ 0.04:0.04
+
+_2053a67417560000_p_Instance
+input_pin
+_427_/A ^ 0.03:0.03 v 0.03:0.03
+
+output_pin
+_427_/X ^ 0.03:0.03 v 0.02:0.03
+
+A -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.12:0.12
+
+input_pin
+_427_/B ^ 0.02:0.02 v 0.02:0.02
+
+output_pin
+_427_/X ^ 0.03:0.03 v 0.02:0.03
+
+B -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.13:0.13
+
+_9053a67417560000_p_Instance
+input_pin
+_428_/A ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_428_/X ^ 0.45:0.45 v 0.20:0.20
+
+A -> X combinational
+  ^ -> ^ 0.34:0.34
+  v -> v 0.21:0.21
+
+_0054a67417560000_p_Instance
+input_pin
+_429_/A ^ 0.45:0.45 v 0.20:0.20
+
+output_pin
+_429_/Y ^ 0.09:0.09 v 0.09:0.09
+
+A -> Y combinational
+  ^ -> v 0.08:0.08
+  v -> ^ 0.14:0.14
+
+_7054a67417560000_p_Instance
+input_pin
+_430_/A ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_430_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.11:0.11
+
+input_pin
+_430_/B ^ 0.45:0.45 v 0.20:0.20
+
+output_pin
+_430_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.22:0.22
+  v -> v 0.22:0.22
+
+_e054a67417560000_p_Instance
+input_pin
+_431_/A1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_431_/X ^ 0.02:0.02 v 0.03:0.03
+
+A1 -> X combinational
+  ^ -> ^ 0.09:0.09
+  v -> v 0.18:0.18
+
+input_pin
+_431_/A2 ^ 0.09:0.09 v 0.09:0.09
+
+output_pin
+_431_/X ^ 0.02:0.02 v 0.03:0.03
+
+A2 -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.22:0.22
+
+input_pin
+_431_/B1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_431_/X ^ 0.02:0.02 v 0.03:0.03
+
+B1 -> X combinational
+  ^ -> ^ 0.07:0.07
+  v -> v 0.16:0.16
+
+_10dea77417560000_p_Instance
+input_pin
+_432_/A ^ 0.45:0.45 v 0.20:0.20
+
+output_pin
+_432_/X ^ 0.04:0.05 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.20:0.20
+
+input_pin
+_432_/B ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_432_/X ^ 0.04:0.05 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.12:0.12
+  v -> v 0.13:0.13
+
+_80dea77417560000_p_Instance
+input_pin
+_433_/A1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_433_/X ^ 0.02:0.02 v 0.03:0.03
+
+A1 -> X combinational
+  ^ -> ^ 0.09:0.09
+  v -> v 0.18:0.18
+
+input_pin
+_433_/A2 ^ 0.09:0.09 v 0.09:0.09
+
+output_pin
+_433_/X ^ 0.02:0.02 v 0.03:0.03
+
+A2 -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.22:0.22
+
+input_pin
+_433_/B1 ^ 0.04:0.05 v 0.03:0.03
+
+output_pin
+_433_/X ^ 0.02:0.02 v 0.03:0.03
+
+B1 -> X combinational
+  ^ -> ^ 0.07:0.07
+  v -> v 0.16:0.16
+
+_f0dea77417560000_p_Instance
+input_pin
+_434_/A ^ 0.45:0.45 v 0.20:0.20
+
+output_pin
+_434_/X ^ 0.04:0.05 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.20:0.20
+
+input_pin
+_434_/B ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_434_/X ^ 0.04:0.05 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.12:0.12
+  v -> v 0.13:0.13
+
+_60dfa77417560000_p_Instance
+input_pin
+_435_/A1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_435_/X ^ 0.02:0.02 v 0.03:0.03
+
+A1 -> X combinational
+  ^ -> ^ 0.09:0.09
+  v -> v 0.18:0.18
+
+input_pin
+_435_/A2 ^ 0.09:0.09 v 0.09:0.09
+
+output_pin
+_435_/X ^ 0.02:0.02 v 0.03:0.03
+
+A2 -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.22:0.22
+
+input_pin
+_435_/B1 ^ 0.04:0.05 v 0.03:0.03
+
+output_pin
+_435_/X ^ 0.02:0.02 v 0.03:0.03
+
+B1 -> X combinational
+  ^ -> ^ 0.07:0.07
+  v -> v 0.16:0.16
+
+_d0dfa77417560000_p_Instance
+input_pin
+_436_/A ^ 0.45:0.45 v 0.20:0.20
+
+output_pin
+_436_/X ^ 0.04:0.05 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.20:0.20
+
+input_pin
+_436_/B ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_436_/X ^ 0.04:0.05 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.12:0.12
+  v -> v 0.13:0.13
+
+_40e0a77417560000_p_Instance
+input_pin
+_437_/A1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_437_/X ^ 0.02:0.02 v 0.03:0.03
+
+A1 -> X combinational
+  ^ -> ^ 0.09:0.09
+  v -> v 0.18:0.18
+
+input_pin
+_437_/A2 ^ 0.09:0.09 v 0.09:0.09
+
+output_pin
+_437_/X ^ 0.02:0.02 v 0.03:0.03
+
+A2 -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.22:0.22
+
+input_pin
+_437_/B1 ^ 0.04:0.05 v 0.03:0.03
+
+output_pin
+_437_/X ^ 0.02:0.02 v 0.03:0.03
+
+B1 -> X combinational
+  ^ -> ^ 0.07:0.07
+  v -> v 0.16:0.16
+
+_b0e0a77417560000_p_Instance
+input_pin
+_438_/A ^ 0.45:0.45 v 0.20:0.20
+
+output_pin
+_438_/X ^ 0.04:0.05 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.20:0.20
+
+input_pin
+_438_/B ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_438_/X ^ 0.04:0.05 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.12:0.12
+  v -> v 0.13:0.13
+
+_20e1a77417560000_p_Instance
+input_pin
+_439_/A1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_439_/X ^ 0.02:0.02 v 0.03:0.03
+
+A1 -> X combinational
+  ^ -> ^ 0.09:0.09
+  v -> v 0.18:0.18
+
+input_pin
+_439_/A2 ^ 0.09:0.09 v 0.09:0.09
+
+output_pin
+_439_/X ^ 0.02:0.02 v 0.03:0.03
+
+A2 -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.22:0.22
+
+input_pin
+_439_/B1 ^ 0.04:0.05 v 0.03:0.03
+
+output_pin
+_439_/X ^ 0.02:0.02 v 0.03:0.03
+
+B1 -> X combinational
+  ^ -> ^ 0.07:0.07
+  v -> v 0.16:0.16
+
+_90e1a77417560000_p_Instance
+input_pin
+_440_/A ^ 0.45:0.45 v 0.20:0.20
+
+output_pin
+_440_/X ^ 0.04:0.05 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.20:0.20
+
+input_pin
+_440_/B ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_440_/X ^ 0.04:0.05 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.12:0.12
+  v -> v 0.13:0.13
+
+_00e2a77417560000_p_Instance
+input_pin
+_441_/A1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_441_/X ^ 0.02:0.02 v 0.03:0.03
+
+A1 -> X combinational
+  ^ -> ^ 0.09:0.09
+  v -> v 0.18:0.18
+
+input_pin
+_441_/A2 ^ 0.09:0.09 v 0.09:0.09
+
+output_pin
+_441_/X ^ 0.02:0.02 v 0.03:0.03
+
+A2 -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.22:0.22
+
+input_pin
+_441_/B1 ^ 0.04:0.05 v 0.03:0.03
+
+output_pin
+_441_/X ^ 0.02:0.02 v 0.03:0.03
+
+B1 -> X combinational
+  ^ -> ^ 0.07:0.07
+  v -> v 0.16:0.16
+
+_70e2a77417560000_p_Instance
+input_pin
+_442_/A ^ 0.45:0.45 v 0.20:0.20
+
+output_pin
+_442_/X ^ 0.04:0.05 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.20:0.20
+
+input_pin
+_442_/B ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_442_/X ^ 0.04:0.05 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.12:0.12
+  v -> v 0.13:0.13
+
+_e0e2a77417560000_p_Instance
+input_pin
+_443_/A1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_443_/X ^ 0.02:0.02 v 0.03:0.03
+
+A1 -> X combinational
+  ^ -> ^ 0.09:0.09
+  v -> v 0.18:0.18
+
+input_pin
+_443_/A2 ^ 0.09:0.09 v 0.09:0.09
+
+output_pin
+_443_/X ^ 0.02:0.02 v 0.03:0.03
+
+A2 -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.22:0.22
+
+input_pin
+_443_/B1 ^ 0.04:0.05 v 0.03:0.03
+
+output_pin
+_443_/X ^ 0.02:0.02 v 0.03:0.03
+
+B1 -> X combinational
+  ^ -> ^ 0.07:0.07
+  v -> v 0.16:0.16
+
+_50e3a77417560000_p_Instance
+input_pin
+_444_/A ^ 0.45:0.45 v 0.20:0.20
+
+output_pin
+_444_/X ^ 0.04:0.05 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.20:0.20
+
+input_pin
+_444_/B ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_444_/X ^ 0.04:0.05 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.12:0.12
+  v -> v 0.13:0.13
+
+_c0e3a77417560000_p_Instance
+input_pin
+_445_/A1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_445_/X ^ 0.02:0.02 v 0.03:0.03
+
+A1 -> X combinational
+  ^ -> ^ 0.09:0.09
+  v -> v 0.18:0.18
+
+input_pin
+_445_/A2 ^ 0.09:0.09 v 0.09:0.09
+
+output_pin
+_445_/X ^ 0.02:0.02 v 0.03:0.03
+
+A2 -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.22:0.22
+
+input_pin
+_445_/B1 ^ 0.04:0.05 v 0.03:0.03
+
+output_pin
+_445_/X ^ 0.02:0.02 v 0.03:0.03
+
+B1 -> X combinational
+  ^ -> ^ 0.07:0.07
+  v -> v 0.16:0.16
+
+_30e4a77417560000_p_Instance
+input_pin
+_446_/A ^ 0.03:0.03 v 0.03:0.03
+
+output_pin
+_446_/X ^ 0.11:0.11 v 0.06:0.06
+
+A -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_a0e4a77417560000_p_Instance
+input_pin
+_447_/A ^ 0.03:0.03 v 0.03:0.03
+
+output_pin
+_447_/X ^ 0.10:0.10 v 0.05:0.05
+
+A -> X combinational
+  ^ -> ^ 0.14:0.14
+  v -> v 0.15:0.15
+
+_10e5a77417560000_p_Instance
+input_pin
+_448_/A ^ 0.10:0.10 v 0.05:0.05
+
+output_pin
+_448_/Y ^ 0.04:0.04 v 0.03:0.03
+
+A -> Y combinational
+  ^ -> v 0.04:0.04
+  v -> ^ 0.06:0.06
+
+_80e5a77417560000_p_Instance
+input_pin
+_449_/A ^ 0.11:0.11 v 0.06:0.06
+
+output_pin
+_449_/X ^ 0.05:0.05 v 0.05:0.05
+
+A -> X combinational
+  ^ -> ^ 0.14:0.14
+  v -> v 0.26:0.26
+
+input_pin
+_449_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_449_/X ^ 0.05:0.05 v 0.05:0.05
+
+B -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.23:0.23
+
+_f0e5a77417560000_p_Instance
+input_pin
+_450_/A ^ 0.11:0.11 v 0.06:0.06
+
+output_pin
+_450_/Y ^ 0.03:0.03 v 0.03:0.03
+
+A -> Y combinational
+  ^ -> v 0.04:0.04
+  v -> ^ 0.05:0.05
+
+_60e6a77417560000_p_Instance
+input_pin
+_451_/A ^ 0.03:0.03 v 0.03:0.03
+
+output_pin
+_451_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.12:0.12
+  v -> v 0.13:0.13
+
+input_pin
+_451_/B ^ 0.10:0.10 v 0.05:0.05
+
+output_pin
+_451_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.16:0.16
+
+_d0e6a77417560000_p_Instance
+input_pin
+_452_/A ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_452_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.11:0.11
+
+input_pin
+_452_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_452_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.14:0.14
+
+_40e7a77417560000_p_Instance
+input_pin
+_453_/A1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_453_/X ^ 0.02:0.02 v 0.03:0.03
+
+A1 -> X combinational
+  ^ -> ^ 0.09:0.09
+  v -> v 0.18:0.18
+
+input_pin
+_453_/A2 ^ 0.05:0.05 v 0.05:0.05
+
+output_pin
+_453_/X ^ 0.02:0.02 v 0.03:0.03
+
+A2 -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.20:0.20
+
+input_pin
+_453_/B1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_453_/X ^ 0.02:0.02 v 0.03:0.03
+
+B1 -> X combinational
+  ^ -> ^ 0.07:0.07
+  v -> v 0.16:0.16
+
+_b0e7a77417560000_p_Instance
+input_pin
+_454_/A ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_454_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.11:0.11
+
+input_pin
+_454_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_454_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.14:0.14
+
+_20e8a77417560000_p_Instance
+input_pin
+_455_/A1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_455_/X ^ 0.02:0.02 v 0.03:0.03
+
+A1 -> X combinational
+  ^ -> ^ 0.09:0.09
+  v -> v 0.18:0.18
+
+input_pin
+_455_/A2 ^ 0.05:0.05 v 0.05:0.05
+
+output_pin
+_455_/X ^ 0.02:0.02 v 0.03:0.03
+
+A2 -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.20:0.20
+
+input_pin
+_455_/B1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_455_/X ^ 0.02:0.02 v 0.03:0.03
+
+B1 -> X combinational
+  ^ -> ^ 0.07:0.07
+  v -> v 0.16:0.16
+
+_90e8a77417560000_p_Instance
+input_pin
+_456_/A ^ 0.03:0.03 v 0.03:0.03
+
+output_pin
+_456_/X ^ 0.09:0.09 v 0.05:0.05
+
+A -> X combinational
+  ^ -> ^ 0.14:0.14
+  v -> v 0.15:0.15
+
+_00e9a77417560000_p_Instance
+input_pin
+_457_/A ^ 0.03:0.03 v 0.03:0.03
+
+output_pin
+_457_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.09:0.09
+  v -> v 0.23:0.23
+
+input_pin
+_457_/B ^ 0.10:0.10 v 0.05:0.05
+
+output_pin
+_457_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.22:0.22
+
+_70e9a77417560000_p_Instance
+input_pin
+_458_/A ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_458_/X ^ 0.53:0.53 v 0.24:0.24
+
+A -> X combinational
+  ^ -> ^ 0.41:0.41
+  v -> v 0.25:0.25
+
+_e0e9a77417560000_p_Instance
+input_pin
+_459_/A ^ 0.03:0.03 v 0.03:0.03
+
+output_pin
+_459_/X ^ 0.10:0.10 v 0.06:0.06
+
+A -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.16:0.16
+
+_50eaa77417560000_p_Instance
+input_pin
+_460_/A ^ 0.11:0.11 v 0.06:0.06
+
+output_pin
+_460_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.17:0.17
+  v -> v 0.14:0.14
+
+input_pin
+_460_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_460_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.15:0.15
+
+input_pin
+_460_/C ^ 0.10:0.10 v 0.06:0.06
+
+output_pin
+_460_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.18:0.18
+  v -> v 0.17:0.17
+
+_c0eaa77417560000_p_Instance
+input_pin
+_461_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_461_/X ^ 0.24:0.24 v 0.10:0.10
+
+A -> X combinational
+  ^ -> ^ 0.21:0.21
+  v -> v 0.14:0.14
+
+_30eba77417560000_p_Instance
+input_pin
+_462_/A ^ 0.24:0.24 v 0.10:0.10
+
+output_pin
+_462_/X ^ 0.11:0.11 v 0.05:0.05
+
+A -> X combinational
+  ^ -> ^ 0.22:0.22
+  v -> v 0.19:0.19
+
+_a0eba77417560000_p_Instance
+input_pin
+_463_/A1 ^ 0.09:0.09 v 0.05:0.05
+
+output_pin
+_463_/X ^ 0.02:0.03 v 0.03:0.03
+
+A1 -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.19:0.19
+
+input_pin
+_463_/A2 ^ 0.53:0.53 v 0.24:0.24
+
+output_pin
+_463_/X ^ 0.02:0.03 v 0.03:0.03
+
+A2 -> X combinational
+  ^ -> ^ 0.19:0.19
+  v -> v 0.27:0.27
+
+input_pin
+_463_/B1 ^ 0.11:0.11 v 0.05:0.05
+
+output_pin
+_463_/X ^ 0.02:0.03 v 0.03:0.03
+
+B1 -> X combinational
+  ^ -> ^ 0.09:0.09
+  v -> v 0.17:0.17
+
+_10eca77417560000_p_Instance
+input_pin
+_464_/A ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_464_/X ^ 0.46:0.46 v 0.20:0.20
+
+A -> X combinational
+  ^ -> ^ 0.35:0.35
+  v -> v 0.21:0.21
+
+_80eca77417560000_p_Instance
+input_pin
+_465_/A ^ 0.46:0.46 v 0.20:0.20
+
+output_pin
+_465_/Y ^ 0.09:0.09 v 0.09:0.09
+
+A -> Y combinational
+  ^ -> v 0.08:0.08
+  v -> ^ 0.14:0.14
+
+_f0eca77417560000_p_Instance
+input_pin
+_466_/A ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_466_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.11:0.11
+
+input_pin
+_466_/B ^ 0.46:0.46 v 0.20:0.20
+
+output_pin
+_466_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.22:0.22
+  v -> v 0.23:0.23
+
+_60eda77417560000_p_Instance
+input_pin
+_467_/A1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_467_/X ^ 0.02:0.02 v 0.03:0.03
+
+A1 -> X combinational
+  ^ -> ^ 0.09:0.09
+  v -> v 0.18:0.18
+
+input_pin
+_467_/A2 ^ 0.09:0.09 v 0.09:0.09
+
+output_pin
+_467_/X ^ 0.02:0.02 v 0.03:0.03
+
+A2 -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.22:0.22
+
+input_pin
+_467_/B1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_467_/X ^ 0.02:0.02 v 0.03:0.03
+
+B1 -> X combinational
+  ^ -> ^ 0.07:0.07
+  v -> v 0.16:0.16
+
+_d0eda77417560000_p_Instance
+input_pin
+_468_/A ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_468_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.11:0.11
+
+input_pin
+_468_/B ^ 0.46:0.46 v 0.20:0.20
+
+output_pin
+_468_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.22:0.22
+  v -> v 0.23:0.23
+
+_40eea77417560000_p_Instance
+input_pin
+_469_/A1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_469_/X ^ 0.02:0.02 v 0.03:0.03
+
+A1 -> X combinational
+  ^ -> ^ 0.09:0.09
+  v -> v 0.18:0.18
+
+input_pin
+_469_/A2 ^ 0.09:0.09 v 0.09:0.09
+
+output_pin
+_469_/X ^ 0.02:0.02 v 0.03:0.03
+
+A2 -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.22:0.22
+
+input_pin
+_469_/B1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_469_/X ^ 0.02:0.02 v 0.03:0.03
+
+B1 -> X combinational
+  ^ -> ^ 0.07:0.07
+  v -> v 0.16:0.16
+
+_b0eea77417560000_p_Instance
+input_pin
+_470_/A ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_470_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.11:0.11
+
+input_pin
+_470_/B ^ 0.46:0.46 v 0.20:0.20
+
+output_pin
+_470_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.22:0.22
+  v -> v 0.23:0.23
+
+_20efa77417560000_p_Instance
+input_pin
+_471_/A1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_471_/X ^ 0.02:0.02 v 0.03:0.03
+
+A1 -> X combinational
+  ^ -> ^ 0.09:0.09
+  v -> v 0.18:0.18
+
+input_pin
+_471_/A2 ^ 0.09:0.09 v 0.09:0.09
+
+output_pin
+_471_/X ^ 0.02:0.02 v 0.03:0.03
+
+A2 -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.22:0.22
+
+input_pin
+_471_/B1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_471_/X ^ 0.02:0.02 v 0.03:0.03
+
+B1 -> X combinational
+  ^ -> ^ 0.07:0.07
+  v -> v 0.16:0.16
+
+_90efa77417560000_p_Instance
+input_pin
+_472_/A ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_472_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.11:0.11
+
+input_pin
+_472_/B ^ 0.46:0.46 v 0.20:0.20
+
+output_pin
+_472_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.22:0.22
+  v -> v 0.23:0.23
+
+_00f0a77417560000_p_Instance
+input_pin
+_473_/A1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_473_/X ^ 0.02:0.02 v 0.03:0.03
+
+A1 -> X combinational
+  ^ -> ^ 0.09:0.09
+  v -> v 0.18:0.18
+
+input_pin
+_473_/A2 ^ 0.09:0.09 v 0.09:0.09
+
+output_pin
+_473_/X ^ 0.02:0.02 v 0.03:0.03
+
+A2 -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.22:0.22
+
+input_pin
+_473_/B1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_473_/X ^ 0.02:0.02 v 0.03:0.03
+
+B1 -> X combinational
+  ^ -> ^ 0.07:0.07
+  v -> v 0.16:0.16
+
+_70f0a77417560000_p_Instance
+input_pin
+_474_/A ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_474_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.11:0.11
+
+input_pin
+_474_/B ^ 0.46:0.46 v 0.20:0.20
+
+output_pin
+_474_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.22:0.22
+  v -> v 0.23:0.23
+
+_e0f0a77417560000_p_Instance
+input_pin
+_475_/A1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_475_/X ^ 0.02:0.02 v 0.03:0.03
+
+A1 -> X combinational
+  ^ -> ^ 0.09:0.09
+  v -> v 0.18:0.18
+
+input_pin
+_475_/A2 ^ 0.09:0.09 v 0.09:0.09
+
+output_pin
+_475_/X ^ 0.02:0.02 v 0.03:0.03
+
+A2 -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.22:0.22
+
+input_pin
+_475_/B1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_475_/X ^ 0.02:0.02 v 0.03:0.03
+
+B1 -> X combinational
+  ^ -> ^ 0.07:0.07
+  v -> v 0.16:0.16
+
+_50f1a77417560000_p_Instance
+input_pin
+_476_/A ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_476_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.11:0.11
+
+input_pin
+_476_/B ^ 0.46:0.46 v 0.20:0.20
+
+output_pin
+_476_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.22:0.22
+  v -> v 0.23:0.23
+
+_c0f1a77417560000_p_Instance
+input_pin
+_477_/A1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_477_/X ^ 0.02:0.02 v 0.03:0.03
+
+A1 -> X combinational
+  ^ -> ^ 0.09:0.09
+  v -> v 0.18:0.18
+
+input_pin
+_477_/A2 ^ 0.09:0.09 v 0.09:0.09
+
+output_pin
+_477_/X ^ 0.02:0.02 v 0.03:0.03
+
+A2 -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.22:0.22
+
+input_pin
+_477_/B1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_477_/X ^ 0.02:0.02 v 0.03:0.03
+
+B1 -> X combinational
+  ^ -> ^ 0.07:0.07
+  v -> v 0.16:0.16
+
+_30f2a77417560000_p_Instance
+input_pin
+_478_/A ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_478_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.11:0.11
+
+input_pin
+_478_/B ^ 0.46:0.46 v 0.20:0.20
+
+output_pin
+_478_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.22:0.22
+  v -> v 0.23:0.23
+
+_a0f2a77417560000_p_Instance
+input_pin
+_479_/A1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_479_/X ^ 0.02:0.02 v 0.03:0.03
+
+A1 -> X combinational
+  ^ -> ^ 0.09:0.09
+  v -> v 0.18:0.18
+
+input_pin
+_479_/A2 ^ 0.09:0.09 v 0.09:0.09
+
+output_pin
+_479_/X ^ 0.02:0.02 v 0.03:0.03
+
+A2 -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.22:0.22
+
+input_pin
+_479_/B1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_479_/X ^ 0.02:0.02 v 0.03:0.03
+
+B1 -> X combinational
+  ^ -> ^ 0.07:0.07
+  v -> v 0.16:0.16
+
+_10f3a77417560000_p_Instance
+input_pin
+_480_/A ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_480_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.11:0.11
+
+input_pin
+_480_/B ^ 0.46:0.46 v 0.20:0.20
+
+output_pin
+_480_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.22:0.22
+  v -> v 0.23:0.23
+
+_80f3a77417560000_p_Instance
+input_pin
+_481_/A1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_481_/X ^ 0.02:0.02 v 0.03:0.03
+
+A1 -> X combinational
+  ^ -> ^ 0.09:0.09
+  v -> v 0.18:0.18
+
+input_pin
+_481_/A2 ^ 0.09:0.09 v 0.09:0.09
+
+output_pin
+_481_/X ^ 0.02:0.02 v 0.03:0.03
+
+A2 -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.22:0.22
+
+input_pin
+_481_/B1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_481_/X ^ 0.02:0.02 v 0.03:0.03
+
+B1 -> X combinational
+  ^ -> ^ 0.07:0.07
+  v -> v 0.16:0.16
+
+_f0f3a77417560000_p_Instance
+input_pin
+_482_/A ^ 0.11:0.11 v 0.06:0.06
+
+output_pin
+_482_/X ^ 0.08:0.08 v 0.04:0.05
+
+A -> X combinational
+  ^ -> ^ 0.19:0.19
+  v -> v 0.16:0.16
+
+input_pin
+_482_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_482_/X ^ 0.08:0.08 v 0.04:0.05
+
+B -> X combinational
+  ^ -> ^ 0.17:0.17
+  v -> v 0.17:0.17
+
+_60f4a77417560000_p_Instance
+input_pin
+_483_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_483_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.13:0.13
+
+input_pin
+_483_/B ^ 0.08:0.08 v 0.04:0.05
+
+output_pin
+_483_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.14:0.14
+  v -> v 0.15:0.15
+
+_d0f4a77417560000_p_Instance
+input_pin
+_484_/A1 ^ 0.05:0.05 v 0.04:0.04
+
+output_pin
+_484_/X ^ 0.02:0.03 v 0.03:0.03
+
+A1 -> X combinational
+  ^ -> ^ 0.09:0.09
+  v -> v 0.18:0.18
+
+input_pin
+_484_/A2 ^ 0.53:0.53 v 0.24:0.24
+
+output_pin
+_484_/X ^ 0.02:0.03 v 0.03:0.03
+
+A2 -> X combinational
+  ^ -> ^ 0.19:0.19
+  v -> v 0.27:0.27
+
+input_pin
+_484_/B1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_484_/X ^ 0.02:0.03 v 0.03:0.03
+
+B1 -> X combinational
+  ^ -> ^ 0.07:0.07
+  v -> v 0.16:0.16
+
+_40f5a77417560000_p_Instance
+input_pin
+_485_/A ^ 0.05:0.05 v 0.04:0.04
+
+output_pin
+_485_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.13:0.13
+
+input_pin
+_485_/B ^ 0.08:0.08 v 0.04:0.05
+
+output_pin
+_485_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.14:0.14
+  v -> v 0.15:0.15
+
+_b0f5a77417560000_p_Instance
+input_pin
+_486_/A1 ^ 0.05:0.05 v 0.04:0.04
+
+output_pin
+_486_/X ^ 0.02:0.03 v 0.03:0.03
+
+A1 -> X combinational
+  ^ -> ^ 0.09:0.09
+  v -> v 0.18:0.18
+
+input_pin
+_486_/A2 ^ 0.53:0.53 v 0.24:0.24
+
+output_pin
+_486_/X ^ 0.02:0.03 v 0.03:0.03
+
+A2 -> X combinational
+  ^ -> ^ 0.19:0.19
+  v -> v 0.27:0.27
+
+input_pin
+_486_/B1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_486_/X ^ 0.02:0.03 v 0.03:0.03
+
+B1 -> X combinational
+  ^ -> ^ 0.07:0.07
+  v -> v 0.16:0.16
+
+_20f6a77417560000_p_Instance
+input_pin
+_487_/A ^ 0.05:0.05 v 0.04:0.04
+
+output_pin
+_487_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.13:0.13
+
+input_pin
+_487_/B ^ 0.08:0.08 v 0.04:0.05
+
+output_pin
+_487_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.14:0.14
+  v -> v 0.15:0.15
+
+_90f6a77417560000_p_Instance
+input_pin
+_488_/A1 ^ 0.05:0.05 v 0.04:0.04
+
+output_pin
+_488_/X ^ 0.02:0.03 v 0.03:0.03
+
+A1 -> X combinational
+  ^ -> ^ 0.09:0.09
+  v -> v 0.18:0.18
+
+input_pin
+_488_/A2 ^ 0.53:0.53 v 0.24:0.24
+
+output_pin
+_488_/X ^ 0.02:0.03 v 0.03:0.03
+
+A2 -> X combinational
+  ^ -> ^ 0.19:0.19
+  v -> v 0.27:0.27
+
+input_pin
+_488_/B1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_488_/X ^ 0.02:0.03 v 0.03:0.03
+
+B1 -> X combinational
+  ^ -> ^ 0.07:0.07
+  v -> v 0.16:0.16
+
+_00f7a77417560000_p_Instance
+input_pin
+_489_/A ^ 0.05:0.05 v 0.04:0.04
+
+output_pin
+_489_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.13:0.13
+
+input_pin
+_489_/B ^ 0.08:0.08 v 0.04:0.05
+
+output_pin
+_489_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.14:0.14
+  v -> v 0.15:0.15
+
+_70f7a77417560000_p_Instance
+input_pin
+_490_/A1 ^ 0.05:0.05 v 0.04:0.04
+
+output_pin
+_490_/X ^ 0.02:0.03 v 0.03:0.03
+
+A1 -> X combinational
+  ^ -> ^ 0.09:0.09
+  v -> v 0.18:0.18
+
+input_pin
+_490_/A2 ^ 0.53:0.53 v 0.24:0.24
+
+output_pin
+_490_/X ^ 0.02:0.03 v 0.03:0.03
+
+A2 -> X combinational
+  ^ -> ^ 0.19:0.19
+  v -> v 0.27:0.27
+
+input_pin
+_490_/B1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_490_/X ^ 0.02:0.03 v 0.03:0.03
+
+B1 -> X combinational
+  ^ -> ^ 0.07:0.07
+  v -> v 0.16:0.16
+
+_e0f7a77417560000_p_Instance
+input_pin
+_491_/A ^ 0.05:0.05 v 0.04:0.04
+
+output_pin
+_491_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.13:0.13
+
+input_pin
+_491_/B ^ 0.08:0.08 v 0.04:0.05
+
+output_pin
+_491_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.14:0.14
+  v -> v 0.15:0.15
+
+_50f8a77417560000_p_Instance
+input_pin
+_492_/A1 ^ 0.05:0.05 v 0.04:0.04
+
+output_pin
+_492_/X ^ 0.02:0.03 v 0.03:0.03
+
+A1 -> X combinational
+  ^ -> ^ 0.09:0.09
+  v -> v 0.18:0.18
+
+input_pin
+_492_/A2 ^ 0.53:0.53 v 0.24:0.24
+
+output_pin
+_492_/X ^ 0.02:0.03 v 0.03:0.03
+
+A2 -> X combinational
+  ^ -> ^ 0.19:0.19
+  v -> v 0.27:0.27
+
+input_pin
+_492_/B1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_492_/X ^ 0.02:0.03 v 0.03:0.03
+
+B1 -> X combinational
+  ^ -> ^ 0.07:0.07
+  v -> v 0.16:0.16
+
+_c0f8a77417560000_p_Instance
+input_pin
+_493_/A ^ 0.05:0.05 v 0.04:0.04
+
+output_pin
+_493_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.13:0.13
+
+input_pin
+_493_/B ^ 0.08:0.08 v 0.04:0.05
+
+output_pin
+_493_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.14:0.14
+  v -> v 0.15:0.15
+
+_30f9a77417560000_p_Instance
+input_pin
+_494_/A1 ^ 0.05:0.05 v 0.04:0.04
+
+output_pin
+_494_/X ^ 0.02:0.03 v 0.03:0.03
+
+A1 -> X combinational
+  ^ -> ^ 0.09:0.09
+  v -> v 0.18:0.18
+
+input_pin
+_494_/A2 ^ 0.53:0.53 v 0.24:0.24
+
+output_pin
+_494_/X ^ 0.02:0.03 v 0.03:0.03
+
+A2 -> X combinational
+  ^ -> ^ 0.19:0.19
+  v -> v 0.27:0.27
+
+input_pin
+_494_/B1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_494_/X ^ 0.02:0.03 v 0.03:0.03
+
+B1 -> X combinational
+  ^ -> ^ 0.07:0.07
+  v -> v 0.16:0.16
+
+_a0f9a77417560000_p_Instance
+input_pin
+_495_/A ^ 0.05:0.05 v 0.04:0.04
+
+output_pin
+_495_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.13:0.13
+
+input_pin
+_495_/B ^ 0.08:0.08 v 0.04:0.05
+
+output_pin
+_495_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.14:0.14
+  v -> v 0.15:0.15
+
+_10faa77417560000_p_Instance
+input_pin
+_496_/A1 ^ 0.05:0.05 v 0.04:0.04
+
+output_pin
+_496_/X ^ 0.02:0.03 v 0.03:0.03
+
+A1 -> X combinational
+  ^ -> ^ 0.09:0.09
+  v -> v 0.18:0.18
+
+input_pin
+_496_/A2 ^ 0.53:0.53 v 0.24:0.24
+
+output_pin
+_496_/X ^ 0.02:0.03 v 0.03:0.03
+
+A2 -> X combinational
+  ^ -> ^ 0.19:0.19
+  v -> v 0.27:0.27
+
+input_pin
+_496_/B1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_496_/X ^ 0.02:0.03 v 0.03:0.03
+
+B1 -> X combinational
+  ^ -> ^ 0.07:0.07
+  v -> v 0.16:0.16
+
+_80faa77417560000_p_Instance
+input_pin
+_497_/A ^ 0.05:0.05 v 0.04:0.04
+
+output_pin
+_497_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.13:0.13
+
+input_pin
+_497_/B ^ 0.08:0.08 v 0.04:0.05
+
+output_pin
+_497_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.14:0.14
+  v -> v 0.15:0.15
+
+_f0faa77417560000_p_Instance
+input_pin
+_498_/A1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_498_/X ^ 0.02:0.03 v 0.03:0.03
+
+A1 -> X combinational
+  ^ -> ^ 0.09:0.09
+  v -> v 0.18:0.18
+
+input_pin
+_498_/A2 ^ 0.53:0.53 v 0.24:0.24
+
+output_pin
+_498_/X ^ 0.02:0.03 v 0.03:0.03
+
+A2 -> X combinational
+  ^ -> ^ 0.19:0.19
+  v -> v 0.27:0.27
+
+input_pin
+_498_/B1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_498_/X ^ 0.02:0.03 v 0.03:0.03
+
+B1 -> X combinational
+  ^ -> ^ 0.07:0.07
+  v -> v 0.16:0.16
+
+_60fba77417560000_p_Instance
+input_pin
+_499_/A ^ 0.03:0.03 v 0.03:0.03
+
+output_pin
+_499_/X ^ 0.09:0.09 v 0.05:0.05
+
+A -> X combinational
+  ^ -> ^ 0.14:0.14
+  v -> v 0.15:0.15
+
+_d0fba77417560000_p_Instance
+input_pin
+_500_/A ^ 0.09:0.09 v 0.05:0.05
+
+output_pin
+_500_/X ^ 0.33:0.33 v 0.15:0.15
+
+A -> X combinational
+  ^ -> ^ 0.29:0.29
+  v -> v 0.19:0.19
+
+_40fca77417560000_p_Instance
+input_pin
+_501_/A ^ 0.33:0.33 v 0.15:0.15
+
+output_pin
+_501_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.21:0.21
+  v -> v 0.18:0.18
+
+input_pin
+_501_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_501_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.15:0.15
+
+_b0fca77417560000_p_Instance
+input_pin
+_502_/A ^ 0.09:0.09 v 0.05:0.05
+
+output_pin
+_502_/Y ^ 0.02:0.02 v 0.02:0.02
+
+A -> Y combinational
+  ^ -> v 0.03:0.03
+  v -> ^ 0.04:0.04
+
+_20fda77417560000_p_Instance
+input_pin
+_503_/A ^ 0.02:0.02 v 0.02:0.02
+
+output_pin
+_503_/X ^ 0.08:0.08 v 0.05:0.05
+
+A -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.14:0.14
+
+_90fda77417560000_p_Instance
+input_pin
+_504_/A ^ 0.08:0.08 v 0.05:0.05
+
+output_pin
+_504_/X ^ 0.45:0.45 v 0.20:0.20
+
+A -> X combinational
+  ^ -> ^ 0.37:0.37
+  v -> v 0.22:0.22
+
+_00fea77417560000_p_Instance
+input_pin
+_505_/A ^ 0.10:0.10 v 0.06:0.06
+
+output_pin
+_505_/Y ^ 0.03:0.03 v 0.02:0.02
+
+A -> Y combinational
+  ^ -> v 0.03:0.03
+  v -> ^ 0.05:0.05
+
+_70fea77417560000_p_Instance
+input_pin
+_506_/A ^ 0.03:0.03 v 0.03:0.03
+
+output_pin
+_506_/X ^ 0.04:0.04 v 0.07:0.07
+
+A -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.38:0.38
+
+input_pin
+_506_/B ^ 0.10:0.10 v 0.05:0.05
+
+output_pin
+_506_/X ^ 0.04:0.04 v 0.07:0.07
+
+B -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.37:0.37
+
+input_pin
+_506_/C ^ 0.03:0.03 v 0.02:0.02
+
+output_pin
+_506_/X ^ 0.04:0.04 v 0.07:0.07
+
+C -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.32:0.32
+
+_e0fea77417560000_p_Instance
+input_pin
+_507_/A ^ 0.04:0.04 v 0.07:0.07
+
+output_pin
+_507_/X ^ 0.06:0.06 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.14:0.14
+
+_50ffa77417560000_p_Instance
+input_pin
+_508_/A ^ 0.06:0.06 v 0.04:0.04
+
+output_pin
+_508_/X ^ 0.09:0.09 v 0.05:0.05
+
+A -> X combinational
+  ^ -> ^ 0.14:0.14
+  v -> v 0.14:0.14
+
+_c0ffa77417560000_p_Instance
+input_pin
+_509_/A ^ 0.45:0.45 v 0.20:0.20
+
+output_pin
+_509_/X ^ 0.04:0.05 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.20:0.20
+
+input_pin
+_509_/B ^ 0.09:0.09 v 0.05:0.05
+
+output_pin
+_509_/X ^ 0.04:0.05 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.14:0.14
+  v -> v 0.15:0.15
+
+_3000a87417560000_p_Instance
+input_pin
+_510_/A ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_510_/X ^ 0.35:0.35 v 0.16:0.16
+
+A -> X combinational
+  ^ -> ^ 0.28:0.28
+  v -> v 0.17:0.17
+
+_a000a87417560000_p_Instance
+input_pin
+_511_/A ^ 0.35:0.35 v 0.16:0.16
+
+output_pin
+_511_/X ^ 0.32:0.32 v 0.15:0.15
+
+A -> X combinational
+  ^ -> ^ 0.32:0.32
+  v -> v 0.23:0.23
+
+_1001a87417560000_p_Instance
+input_pin
+_512_/A1 ^ 0.33:0.33 v 0.15:0.15
+
+output_pin
+_512_/X ^ 0.03:0.04 v 0.02:0.03
+
+A1 -> X combinational
+  ^ -> ^ 0.18:0.18
+  v -> v 0.25:0.25
+
+input_pin
+_512_/A2 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_512_/X ^ 0.03:0.04 v 0.02:0.03
+
+A2 -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.18:0.18
+
+input_pin
+_512_/B1 ^ 0.32:0.32 v 0.15:0.15
+
+output_pin
+_512_/X ^ 0.03:0.04 v 0.02:0.03
+
+B1 -> X combinational
+  ^ -> ^ 0.18:0.18
+  v -> v 0.16:0.16
+
+_8001a87417560000_p_Instance
+input_pin
+_513_/A1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_513_/X ^ 0.02:0.02 v 0.02:0.03
+
+A1 -> X combinational
+  ^ -> ^ 0.10:0.11
+  v -> v 0.19:0.19
+
+input_pin
+_513_/A2 ^ 0.04:0.05 v 0.03:0.03
+
+output_pin
+_513_/X ^ 0.02:0.02 v 0.02:0.03
+
+A2 -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.17:0.17
+
+input_pin
+_513_/B1 ^ 0.03:0.04 v 0.02:0.03
+
+output_pin
+_513_/X ^ 0.02:0.02 v 0.02:0.03
+
+B1 -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.09:0.10
+
+_f001a87417560000_p_Instance
+input_pin
+_514_/A ^ 0.09:0.09 v 0.05:0.05
+
+output_pin
+_514_/X ^ 0.31:0.31 v 0.13:0.13
+
+A -> X combinational
+  ^ -> ^ 0.27:0.27
+  v -> v 0.18:0.18
+
+_6002a87417560000_p_Instance
+input_pin
+_515_/A ^ 0.31:0.31 v 0.13:0.13
+
+output_pin
+_515_/X ^ 0.03:0.03 v 0.06:0.06
+
+A -> X combinational
+  ^ -> ^ 0.18:0.18
+  v -> v 0.40:0.40
+
+input_pin
+_515_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_515_/X ^ 0.03:0.03 v 0.06:0.06
+
+B -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.34:0.34
+
+input_pin
+_515_/C ^ 0.24:0.24 v 0.10:0.10
+
+output_pin
+_515_/X ^ 0.03:0.03 v 0.06:0.06
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.33:0.33
+
+_d002a87417560000_p_Instance
+input_pin
+_516_/A ^ 0.45:0.45 v 0.20:0.20
+
+output_pin
+_516_/X ^ 0.03:0.04 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.20:0.20
+  v -> v 0.30:0.30
+
+input_pin
+_516_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_516_/X ^ 0.03:0.04 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.09:0.09
+  v -> v 0.21:0.21
+
+_4003a87417560000_p_Instance
+input_pin
+_517_/A ^ 0.31:0.31 v 0.13:0.13
+
+output_pin
+_517_/X ^ 0.03:0.03 v 0.06:0.06
+
+A -> X combinational
+  ^ -> ^ 0.18:0.18
+  v -> v 0.40:0.40
+
+input_pin
+_517_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_517_/X ^ 0.03:0.03 v 0.06:0.06
+
+B -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.35:0.35
+
+input_pin
+_517_/C ^ 0.06:0.06 v 0.04:0.04
+
+output_pin
+_517_/X ^ 0.03:0.03 v 0.06:0.06
+
+C -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.31:0.31
+
+_b003a87417560000_p_Instance
+input_pin
+_518_/A ^ 0.32:0.32 v 0.15:0.15
+
+output_pin
+_518_/X ^ 0.04:0.04 v 0.02:0.03
+
+A -> X combinational
+  ^ -> ^ 0.26:0.26
+  v -> v 0.18:0.18
+
+input_pin
+_518_/B ^ 0.03:0.03 v 0.06:0.06
+
+output_pin
+_518_/X ^ 0.04:0.04 v 0.02:0.03
+
+B -> X combinational
+  ^ -> ^ 0.18:0.18
+  v -> v 0.16:0.16
+
+input_pin
+_518_/C ^ 0.03:0.04 v 0.04:0.04
+
+output_pin
+_518_/X ^ 0.04:0.04 v 0.02:0.03
+
+C -> X combinational
+  ^ -> ^ 0.19:0.19
+  v -> v 0.16:0.16
+
+input_pin
+_518_/D ^ 0.03:0.03 v 0.06:0.06
+
+output_pin
+_518_/X ^ 0.04:0.04 v 0.02:0.03
+
+D -> X combinational
+  ^ -> ^ 0.20:0.20
+  v -> v 0.18:0.18
+
+_2004a87417560000_p_Instance
+input_pin
+_519_/A ^ 0.31:0.31 v 0.13:0.13
+
+output_pin
+_519_/X ^ 0.03:0.03 v 0.06:0.06
+
+A -> X combinational
+  ^ -> ^ 0.18:0.18
+  v -> v 0.40:0.40
+
+input_pin
+_519_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_519_/X ^ 0.03:0.03 v 0.06:0.06
+
+B -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.34:0.34
+
+input_pin
+_519_/C ^ 0.24:0.24 v 0.10:0.10
+
+output_pin
+_519_/X ^ 0.03:0.03 v 0.06:0.06
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.33:0.33
+
+_9004a87417560000_p_Instance
+input_pin
+_520_/A ^ 0.45:0.45 v 0.20:0.20
+
+output_pin
+_520_/X ^ 0.03:0.04 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.20:0.20
+  v -> v 0.30:0.30
+
+input_pin
+_520_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_520_/X ^ 0.03:0.04 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.09:0.09
+  v -> v 0.21:0.21
+
+_0005a87417560000_p_Instance
+input_pin
+_521_/A ^ 0.31:0.31 v 0.13:0.13
+
+output_pin
+_521_/X ^ 0.03:0.03 v 0.06:0.06
+
+A -> X combinational
+  ^ -> ^ 0.18:0.18
+  v -> v 0.40:0.40
+
+input_pin
+_521_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_521_/X ^ 0.03:0.03 v 0.06:0.06
+
+B -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.34:0.34
+
+input_pin
+_521_/C ^ 0.06:0.06 v 0.04:0.04
+
+output_pin
+_521_/X ^ 0.03:0.03 v 0.06:0.06
+
+C -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.31:0.31
+
+_7005a87417560000_p_Instance
+input_pin
+_522_/A ^ 0.32:0.32 v 0.15:0.15
+
+output_pin
+_522_/X ^ 0.04:0.04 v 0.02:0.03
+
+A -> X combinational
+  ^ -> ^ 0.26:0.26
+  v -> v 0.18:0.18
+
+input_pin
+_522_/B ^ 0.03:0.03 v 0.06:0.06
+
+output_pin
+_522_/X ^ 0.04:0.04 v 0.02:0.03
+
+B -> X combinational
+  ^ -> ^ 0.18:0.18
+  v -> v 0.16:0.16
+
+input_pin
+_522_/C ^ 0.03:0.04 v 0.04:0.04
+
+output_pin
+_522_/X ^ 0.04:0.04 v 0.02:0.03
+
+C -> X combinational
+  ^ -> ^ 0.19:0.19
+  v -> v 0.16:0.16
+
+input_pin
+_522_/D ^ 0.03:0.03 v 0.06:0.06
+
+output_pin
+_522_/X ^ 0.04:0.04 v 0.02:0.03
+
+D -> X combinational
+  ^ -> ^ 0.20:0.20
+  v -> v 0.18:0.18
+
+_e005a87417560000_p_Instance
+input_pin
+_523_/A ^ 0.31:0.31 v 0.13:0.13
+
+output_pin
+_523_/X ^ 0.03:0.03 v 0.06:0.06
+
+A -> X combinational
+  ^ -> ^ 0.18:0.18
+  v -> v 0.40:0.40
+
+input_pin
+_523_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_523_/X ^ 0.03:0.03 v 0.06:0.06
+
+B -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.34:0.34
+
+input_pin
+_523_/C ^ 0.24:0.24 v 0.10:0.10
+
+output_pin
+_523_/X ^ 0.03:0.03 v 0.06:0.06
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.33:0.33
+
+_5006a87417560000_p_Instance
+input_pin
+_524_/A ^ 0.31:0.31 v 0.13:0.13
+
+output_pin
+_524_/X ^ 0.03:0.03 v 0.06:0.06
+
+A -> X combinational
+  ^ -> ^ 0.18:0.18
+  v -> v 0.40:0.40
+
+input_pin
+_524_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_524_/X ^ 0.03:0.03 v 0.06:0.06
+
+B -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.34:0.34
+
+input_pin
+_524_/C ^ 0.06:0.06 v 0.04:0.04
+
+output_pin
+_524_/X ^ 0.03:0.03 v 0.06:0.06
+
+C -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.31:0.31
+
+_c006a87417560000_p_Instance
+input_pin
+_525_/A ^ 0.45:0.45 v 0.20:0.20
+
+output_pin
+_525_/X ^ 0.03:0.04 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.20:0.20
+  v -> v 0.30:0.30
+
+input_pin
+_525_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_525_/X ^ 0.03:0.04 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.09:0.09
+  v -> v 0.21:0.21
+
+_3007a87417560000_p_Instance
+input_pin
+_526_/A ^ 0.32:0.32 v 0.15:0.15
+
+output_pin
+_526_/X ^ 0.04:0.04 v 0.02:0.03
+
+A -> X combinational
+  ^ -> ^ 0.26:0.26
+  v -> v 0.18:0.18
+
+input_pin
+_526_/B ^ 0.03:0.03 v 0.06:0.06
+
+output_pin
+_526_/X ^ 0.04:0.04 v 0.02:0.03
+
+B -> X combinational
+  ^ -> ^ 0.18:0.18
+  v -> v 0.16:0.16
+
+input_pin
+_526_/C ^ 0.03:0.03 v 0.06:0.06
+
+output_pin
+_526_/X ^ 0.04:0.04 v 0.02:0.03
+
+C -> X combinational
+  ^ -> ^ 0.19:0.19
+  v -> v 0.17:0.17
+
+input_pin
+_526_/D ^ 0.03:0.04 v 0.04:0.04
+
+output_pin
+_526_/X ^ 0.04:0.04 v 0.02:0.03
+
+D -> X combinational
+  ^ -> ^ 0.20:0.20
+  v -> v 0.17:0.17
+
+_a007a87417560000_p_Instance
+input_pin
+_527_/A ^ 0.35:0.35 v 0.16:0.16
+
+output_pin
+_527_/X ^ 0.38:0.38 v 0.18:0.18
+
+A -> X combinational
+  ^ -> ^ 0.36:0.36
+  v -> v 0.25:0.25
+
+_1008a87417560000_p_Instance
+input_pin
+_528_/A ^ 0.33:0.33 v 0.15:0.15
+
+output_pin
+_528_/X ^ 0.03:0.03 v 0.06:0.06
+
+A -> X combinational
+  ^ -> ^ 0.19:0.19
+  v -> v 0.41:0.41
+
+input_pin
+_528_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_528_/X ^ 0.03:0.03 v 0.06:0.06
+
+B -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.34:0.34
+
+input_pin
+_528_/C ^ 0.11:0.11 v 0.05:0.05
+
+output_pin
+_528_/X ^ 0.03:0.03 v 0.06:0.06
+
+C -> X combinational
+  ^ -> ^ 0.12:0.12
+  v -> v 0.31:0.31
+
+_8008a87417560000_p_Instance
+input_pin
+_529_/A ^ 0.09:0.09 v 0.05:0.05
+
+output_pin
+_529_/X ^ 0.29:0.29 v 0.13:0.13
+
+A -> X combinational
+  ^ -> ^ 0.26:0.26
+  v -> v 0.18:0.18
+
+_f008a87417560000_p_Instance
+input_pin
+_530_/A ^ 0.29:0.29 v 0.13:0.13
+
+output_pin
+_530_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.20:0.20
+  v -> v 0.17:0.17
+
+input_pin
+_530_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_530_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.15:0.15
+
+_6009a87417560000_p_Instance
+input_pin
+_531_/A ^ 0.02:0.02 v 0.02:0.02
+
+output_pin
+_531_/X ^ 0.46:0.46 v 0.21:0.21
+
+A -> X combinational
+  ^ -> ^ 0.36:0.36
+  v -> v 0.22:0.22
+
+_d009a87417560000_p_Instance
+input_pin
+_532_/A ^ 0.46:0.46 v 0.21:0.21
+
+output_pin
+_532_/X ^ 0.04:0.05 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.21:0.21
+
+input_pin
+_532_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_532_/X ^ 0.04:0.05 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.14:0.14
+
+_400aa87417560000_p_Instance
+input_pin
+_533_/A1 ^ 0.45:0.45 v 0.20:0.20
+
+output_pin
+_533_/X ^ 0.02:0.03 v 0.04:0.04
+
+A1 -> X combinational
+  ^ -> ^ 0.20:0.20
+  v -> v 0.36:0.36
+
+input_pin
+_533_/A2 ^ 0.09:0.09 v 0.05:0.05
+
+output_pin
+_533_/X ^ 0.02:0.03 v 0.04:0.04
+
+A2 -> X combinational
+  ^ -> ^ 0.12:0.12
+  v -> v 0.32:0.32
+
+input_pin
+_533_/B1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_533_/X ^ 0.02:0.03 v 0.04:0.04
+
+B1 -> X combinational
+  ^ -> ^ 0.08:0.08
+  v -> v 0.29:0.29
+
+input_pin
+_533_/C1 ^ 0.04:0.05 v 0.03:0.03
+
+output_pin
+_533_/X ^ 0.02:0.03 v 0.04:0.04
+
+C1 -> X combinational
+  ^ -> ^ 0.08:0.08
+  v -> v 0.25:0.25
+
+_b00aa87417560000_p_Instance
+input_pin
+_534_/A ^ 0.38:0.38 v 0.18:0.18
+
+output_pin
+_534_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.24:0.24
+  v -> v 0.19:0.19
+
+input_pin
+_534_/B ^ 0.03:0.03 v 0.06:0.06
+
+output_pin
+_534_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.16:0.16
+
+input_pin
+_534_/C ^ 0.02:0.03 v 0.04:0.04
+
+output_pin
+_534_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_200ba87417560000_p_Instance
+input_pin
+_535_/A ^ 0.33:0.33 v 0.15:0.15
+
+output_pin
+_535_/X ^ 0.03:0.03 v 0.06:0.06
+
+A -> X combinational
+  ^ -> ^ 0.19:0.19
+  v -> v 0.41:0.41
+
+input_pin
+_535_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_535_/X ^ 0.03:0.03 v 0.06:0.06
+
+B -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.34:0.34
+
+input_pin
+_535_/C ^ 0.11:0.11 v 0.05:0.05
+
+output_pin
+_535_/X ^ 0.03:0.03 v 0.06:0.06
+
+C -> X combinational
+  ^ -> ^ 0.12:0.12
+  v -> v 0.31:0.31
+
+_900ba87417560000_p_Instance
+input_pin
+_536_/A ^ 0.29:0.29 v 0.13:0.13
+
+output_pin
+_536_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.20:0.20
+  v -> v 0.17:0.17
+
+input_pin
+_536_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_536_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.15:0.15
+
+_000ca87417560000_p_Instance
+input_pin
+_537_/A ^ 0.46:0.46 v 0.21:0.21
+
+output_pin
+_537_/X ^ 0.04:0.05 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.21:0.21
+
+input_pin
+_537_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_537_/X ^ 0.04:0.05 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.14:0.14
+
+_700ca87417560000_p_Instance
+input_pin
+_538_/A1 ^ 0.45:0.45 v 0.20:0.20
+
+output_pin
+_538_/X ^ 0.02:0.03 v 0.04:0.04
+
+A1 -> X combinational
+  ^ -> ^ 0.20:0.20
+  v -> v 0.36:0.36
+
+input_pin
+_538_/A2 ^ 0.09:0.09 v 0.05:0.05
+
+output_pin
+_538_/X ^ 0.02:0.03 v 0.04:0.04
+
+A2 -> X combinational
+  ^ -> ^ 0.12:0.12
+  v -> v 0.32:0.32
+
+input_pin
+_538_/B1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_538_/X ^ 0.02:0.03 v 0.04:0.04
+
+B1 -> X combinational
+  ^ -> ^ 0.08:0.08
+  v -> v 0.29:0.29
+
+input_pin
+_538_/C1 ^ 0.04:0.05 v 0.03:0.03
+
+output_pin
+_538_/X ^ 0.02:0.03 v 0.04:0.04
+
+C1 -> X combinational
+  ^ -> ^ 0.08:0.08
+  v -> v 0.25:0.25
+
+_e00ca87417560000_p_Instance
+input_pin
+_539_/A ^ 0.38:0.38 v 0.18:0.18
+
+output_pin
+_539_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.24:0.24
+  v -> v 0.19:0.19
+
+input_pin
+_539_/B ^ 0.03:0.03 v 0.06:0.06
+
+output_pin
+_539_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.16:0.16
+
+input_pin
+_539_/C ^ 0.02:0.03 v 0.04:0.04
+
+output_pin
+_539_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_500da87417560000_p_Instance
+input_pin
+_540_/A ^ 0.33:0.33 v 0.15:0.15
+
+output_pin
+_540_/X ^ 0.03:0.03 v 0.06:0.06
+
+A -> X combinational
+  ^ -> ^ 0.19:0.19
+  v -> v 0.41:0.41
+
+input_pin
+_540_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_540_/X ^ 0.03:0.03 v 0.06:0.06
+
+B -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.34:0.34
+
+input_pin
+_540_/C ^ 0.11:0.11 v 0.05:0.05
+
+output_pin
+_540_/X ^ 0.03:0.03 v 0.06:0.06
+
+C -> X combinational
+  ^ -> ^ 0.12:0.12
+  v -> v 0.31:0.31
+
+_c00da87417560000_p_Instance
+input_pin
+_541_/A ^ 0.29:0.29 v 0.13:0.13
+
+output_pin
+_541_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.20:0.20
+  v -> v 0.17:0.17
+
+input_pin
+_541_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_541_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.15:0.15
+
+_300ea87417560000_p_Instance
+input_pin
+_542_/A ^ 0.08:0.08 v 0.05:0.05
+
+output_pin
+_542_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.14:0.14
+  v -> v 0.13:0.13
+
+input_pin
+_542_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_542_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.14:0.14
+
+_a00ea87417560000_p_Instance
+input_pin
+_543_/A1 ^ 0.45:0.45 v 0.20:0.20
+
+output_pin
+_543_/X ^ 0.02:0.03 v 0.04:0.04
+
+A1 -> X combinational
+  ^ -> ^ 0.20:0.20
+  v -> v 0.36:0.36
+
+input_pin
+_543_/A2 ^ 0.09:0.09 v 0.05:0.05
+
+output_pin
+_543_/X ^ 0.02:0.03 v 0.04:0.04
+
+A2 -> X combinational
+  ^ -> ^ 0.12:0.12
+  v -> v 0.32:0.32
+
+input_pin
+_543_/B1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_543_/X ^ 0.02:0.03 v 0.04:0.04
+
+B1 -> X combinational
+  ^ -> ^ 0.08:0.08
+  v -> v 0.29:0.29
+
+input_pin
+_543_/C1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_543_/X ^ 0.02:0.03 v 0.04:0.04
+
+C1 -> X combinational
+  ^ -> ^ 0.08:0.08
+  v -> v 0.25:0.25
+
+_100fa87417560000_p_Instance
+input_pin
+_544_/A ^ 0.38:0.38 v 0.18:0.18
+
+output_pin
+_544_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.24:0.24
+  v -> v 0.19:0.19
+
+input_pin
+_544_/B ^ 0.03:0.03 v 0.06:0.06
+
+output_pin
+_544_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.16:0.16
+
+input_pin
+_544_/C ^ 0.02:0.03 v 0.04:0.04
+
+output_pin
+_544_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_800fa87417560000_p_Instance
+input_pin
+_545_/A ^ 0.33:0.33 v 0.15:0.15
+
+output_pin
+_545_/X ^ 0.03:0.03 v 0.06:0.06
+
+A -> X combinational
+  ^ -> ^ 0.19:0.19
+  v -> v 0.41:0.41
+
+input_pin
+_545_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_545_/X ^ 0.03:0.03 v 0.06:0.06
+
+B -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.34:0.34
+
+input_pin
+_545_/C ^ 0.11:0.11 v 0.05:0.05
+
+output_pin
+_545_/X ^ 0.03:0.03 v 0.06:0.06
+
+C -> X combinational
+  ^ -> ^ 0.12:0.12
+  v -> v 0.31:0.31
+
+_f00fa87417560000_p_Instance
+input_pin
+_546_/A ^ 0.29:0.29 v 0.13:0.13
+
+output_pin
+_546_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.20:0.20
+  v -> v 0.17:0.17
+
+input_pin
+_546_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_546_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.15:0.15
+
+_6010a87417560000_p_Instance
+input_pin
+_547_/A ^ 0.08:0.08 v 0.05:0.05
+
+output_pin
+_547_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.14:0.14
+  v -> v 0.13:0.13
+
+input_pin
+_547_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_547_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.14:0.14
+
+_d010a87417560000_p_Instance
+input_pin
+_548_/A1 ^ 0.45:0.45 v 0.20:0.20
+
+output_pin
+_548_/X ^ 0.02:0.03 v 0.04:0.04
+
+A1 -> X combinational
+  ^ -> ^ 0.20:0.20
+  v -> v 0.36:0.36
+
+input_pin
+_548_/A2 ^ 0.09:0.09 v 0.05:0.05
+
+output_pin
+_548_/X ^ 0.02:0.03 v 0.04:0.04
+
+A2 -> X combinational
+  ^ -> ^ 0.12:0.12
+  v -> v 0.32:0.32
+
+input_pin
+_548_/B1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_548_/X ^ 0.02:0.03 v 0.04:0.04
+
+B1 -> X combinational
+  ^ -> ^ 0.08:0.08
+  v -> v 0.29:0.29
+
+input_pin
+_548_/C1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_548_/X ^ 0.02:0.03 v 0.04:0.04
+
+C1 -> X combinational
+  ^ -> ^ 0.08:0.08
+  v -> v 0.25:0.25
+
+_4011a87417560000_p_Instance
+input_pin
+_549_/A ^ 0.38:0.38 v 0.18:0.18
+
+output_pin
+_549_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.24:0.24
+  v -> v 0.19:0.19
+
+input_pin
+_549_/B ^ 0.03:0.03 v 0.06:0.06
+
+output_pin
+_549_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.16:0.16
+
+input_pin
+_549_/C ^ 0.02:0.03 v 0.04:0.04
+
+output_pin
+_549_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_b011a87417560000_p_Instance
+input_pin
+_550_/A ^ 0.33:0.33 v 0.15:0.15
+
+output_pin
+_550_/X ^ 0.03:0.03 v 0.06:0.06
+
+A -> X combinational
+  ^ -> ^ 0.19:0.19
+  v -> v 0.41:0.41
+
+input_pin
+_550_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_550_/X ^ 0.03:0.03 v 0.06:0.06
+
+B -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.34:0.34
+
+input_pin
+_550_/C ^ 0.11:0.11 v 0.05:0.05
+
+output_pin
+_550_/X ^ 0.03:0.03 v 0.06:0.06
+
+C -> X combinational
+  ^ -> ^ 0.12:0.12
+  v -> v 0.31:0.31
+
+_2012a87417560000_p_Instance
+input_pin
+_551_/A ^ 0.29:0.29 v 0.13:0.13
+
+output_pin
+_551_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.20:0.20
+  v -> v 0.17:0.17
+
+input_pin
+_551_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_551_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.15:0.15
+
+_9012a87417560000_p_Instance
+input_pin
+_552_/A ^ 0.08:0.08 v 0.05:0.05
+
+output_pin
+_552_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.14:0.14
+  v -> v 0.13:0.13
+
+input_pin
+_552_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_552_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.14:0.14
+
+_0013a87417560000_p_Instance
+input_pin
+_553_/A1 ^ 0.46:0.46 v 0.21:0.21
+
+output_pin
+_553_/X ^ 0.02:0.03 v 0.04:0.04
+
+A1 -> X combinational
+  ^ -> ^ 0.20:0.20
+  v -> v 0.37:0.37
+
+input_pin
+_553_/A2 ^ 0.09:0.09 v 0.05:0.05
+
+output_pin
+_553_/X ^ 0.02:0.03 v 0.04:0.04
+
+A2 -> X combinational
+  ^ -> ^ 0.12:0.12
+  v -> v 0.32:0.32
+
+input_pin
+_553_/B1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_553_/X ^ 0.02:0.03 v 0.04:0.04
+
+B1 -> X combinational
+  ^ -> ^ 0.08:0.08
+  v -> v 0.29:0.29
+
+input_pin
+_553_/C1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_553_/X ^ 0.02:0.03 v 0.04:0.04
+
+C1 -> X combinational
+  ^ -> ^ 0.08:0.08
+  v -> v 0.25:0.25
+
+_7013a87417560000_p_Instance
+input_pin
+_554_/A ^ 0.38:0.38 v 0.18:0.18
+
+output_pin
+_554_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.24:0.24
+  v -> v 0.19:0.19
+
+input_pin
+_554_/B ^ 0.03:0.03 v 0.06:0.06
+
+output_pin
+_554_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.16:0.16
+
+input_pin
+_554_/C ^ 0.02:0.03 v 0.04:0.04
+
+output_pin
+_554_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_e013a87417560000_p_Instance
+input_pin
+_555_/A ^ 0.33:0.33 v 0.15:0.15
+
+output_pin
+_555_/X ^ 0.03:0.03 v 0.06:0.06
+
+A -> X combinational
+  ^ -> ^ 0.19:0.19
+  v -> v 0.41:0.41
+
+input_pin
+_555_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_555_/X ^ 0.03:0.03 v 0.06:0.06
+
+B -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.34:0.34
+
+input_pin
+_555_/C ^ 0.11:0.11 v 0.05:0.05
+
+output_pin
+_555_/X ^ 0.03:0.03 v 0.06:0.06
+
+C -> X combinational
+  ^ -> ^ 0.12:0.12
+  v -> v 0.31:0.31
+
+_5014a87417560000_p_Instance
+input_pin
+_556_/A ^ 0.29:0.29 v 0.13:0.13
+
+output_pin
+_556_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.20:0.20
+  v -> v 0.17:0.17
+
+input_pin
+_556_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_556_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.15:0.15
+
+_c014a87417560000_p_Instance
+input_pin
+_557_/A ^ 0.08:0.08 v 0.05:0.05
+
+output_pin
+_557_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.14:0.14
+  v -> v 0.13:0.13
+
+input_pin
+_557_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_557_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.14:0.14
+
+_3015a87417560000_p_Instance
+input_pin
+_558_/A1 ^ 0.46:0.46 v 0.21:0.21
+
+output_pin
+_558_/X ^ 0.02:0.03 v 0.04:0.04
+
+A1 -> X combinational
+  ^ -> ^ 0.20:0.20
+  v -> v 0.37:0.37
+
+input_pin
+_558_/A2 ^ 0.09:0.09 v 0.05:0.05
+
+output_pin
+_558_/X ^ 0.02:0.03 v 0.04:0.04
+
+A2 -> X combinational
+  ^ -> ^ 0.12:0.12
+  v -> v 0.32:0.32
+
+input_pin
+_558_/B1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_558_/X ^ 0.02:0.03 v 0.04:0.04
+
+B1 -> X combinational
+  ^ -> ^ 0.08:0.08
+  v -> v 0.29:0.29
+
+input_pin
+_558_/C1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_558_/X ^ 0.02:0.03 v 0.04:0.04
+
+C1 -> X combinational
+  ^ -> ^ 0.08:0.08
+  v -> v 0.25:0.25
+
+_a015a87417560000_p_Instance
+input_pin
+_559_/A ^ 0.38:0.38 v 0.18:0.18
+
+output_pin
+_559_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.24:0.24
+  v -> v 0.19:0.19
+
+input_pin
+_559_/B ^ 0.03:0.03 v 0.06:0.06
+
+output_pin
+_559_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.16:0.16
+
+input_pin
+_559_/C ^ 0.02:0.03 v 0.04:0.04
+
+output_pin
+_559_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_10dca97417560000_p_Instance
+input_pin
+_560_/A ^ 0.33:0.33 v 0.15:0.15
+
+output_pin
+_560_/X ^ 0.03:0.03 v 0.06:0.06
+
+A -> X combinational
+  ^ -> ^ 0.19:0.19
+  v -> v 0.41:0.41
+
+input_pin
+_560_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_560_/X ^ 0.03:0.03 v 0.06:0.06
+
+B -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.34:0.34
+
+input_pin
+_560_/C ^ 0.11:0.11 v 0.05:0.05
+
+output_pin
+_560_/X ^ 0.03:0.03 v 0.06:0.06
+
+C -> X combinational
+  ^ -> ^ 0.12:0.12
+  v -> v 0.31:0.31
+
+_80dca97417560000_p_Instance
+input_pin
+_561_/A ^ 0.29:0.29 v 0.13:0.13
+
+output_pin
+_561_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.20:0.20
+  v -> v 0.17:0.17
+
+input_pin
+_561_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_561_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.15:0.15
+
+_f0dca97417560000_p_Instance
+input_pin
+_562_/A ^ 0.08:0.08 v 0.05:0.05
+
+output_pin
+_562_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.14:0.14
+  v -> v 0.13:0.13
+
+input_pin
+_562_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_562_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.14:0.14
+
+_60dda97417560000_p_Instance
+input_pin
+_563_/A1 ^ 0.46:0.46 v 0.21:0.21
+
+output_pin
+_563_/X ^ 0.02:0.03 v 0.04:0.04
+
+A1 -> X combinational
+  ^ -> ^ 0.20:0.20
+  v -> v 0.37:0.37
+
+input_pin
+_563_/A2 ^ 0.09:0.09 v 0.05:0.05
+
+output_pin
+_563_/X ^ 0.02:0.03 v 0.04:0.04
+
+A2 -> X combinational
+  ^ -> ^ 0.12:0.12
+  v -> v 0.32:0.32
+
+input_pin
+_563_/B1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_563_/X ^ 0.02:0.03 v 0.04:0.04
+
+B1 -> X combinational
+  ^ -> ^ 0.08:0.08
+  v -> v 0.29:0.29
+
+input_pin
+_563_/C1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_563_/X ^ 0.02:0.03 v 0.04:0.04
+
+C1 -> X combinational
+  ^ -> ^ 0.08:0.08
+  v -> v 0.25:0.25
+
+_d0dda97417560000_p_Instance
+input_pin
+_564_/A ^ 0.38:0.38 v 0.18:0.18
+
+output_pin
+_564_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.24:0.24
+  v -> v 0.19:0.19
+
+input_pin
+_564_/B ^ 0.03:0.03 v 0.06:0.06
+
+output_pin
+_564_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.16:0.16
+
+input_pin
+_564_/C ^ 0.02:0.03 v 0.04:0.04
+
+output_pin
+_564_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_40dea97417560000_p_Instance
+input_pin
+_565_/A ^ 0.33:0.33 v 0.15:0.15
+
+output_pin
+_565_/X ^ 0.03:0.03 v 0.06:0.06
+
+A -> X combinational
+  ^ -> ^ 0.19:0.19
+  v -> v 0.41:0.41
+
+input_pin
+_565_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_565_/X ^ 0.03:0.03 v 0.06:0.06
+
+B -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.34:0.34
+
+input_pin
+_565_/C ^ 0.11:0.11 v 0.05:0.05
+
+output_pin
+_565_/X ^ 0.03:0.03 v 0.06:0.06
+
+C -> X combinational
+  ^ -> ^ 0.12:0.12
+  v -> v 0.31:0.31
+
+_b0dea97417560000_p_Instance
+input_pin
+_566_/A ^ 0.29:0.29 v 0.13:0.13
+
+output_pin
+_566_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.20:0.20
+  v -> v 0.17:0.17
+
+input_pin
+_566_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_566_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.15:0.15
+
+_20dfa97417560000_p_Instance
+input_pin
+_567_/A ^ 0.08:0.08 v 0.05:0.05
+
+output_pin
+_567_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.14:0.14
+  v -> v 0.13:0.13
+
+input_pin
+_567_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_567_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.14:0.14
+
+_90dfa97417560000_p_Instance
+input_pin
+_568_/A1 ^ 0.46:0.46 v 0.21:0.21
+
+output_pin
+_568_/X ^ 0.02:0.03 v 0.04:0.04
+
+A1 -> X combinational
+  ^ -> ^ 0.20:0.20
+  v -> v 0.37:0.37
+
+input_pin
+_568_/A2 ^ 0.09:0.09 v 0.05:0.05
+
+output_pin
+_568_/X ^ 0.02:0.03 v 0.04:0.04
+
+A2 -> X combinational
+  ^ -> ^ 0.12:0.12
+  v -> v 0.32:0.32
+
+input_pin
+_568_/B1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_568_/X ^ 0.02:0.03 v 0.04:0.04
+
+B1 -> X combinational
+  ^ -> ^ 0.08:0.08
+  v -> v 0.29:0.29
+
+input_pin
+_568_/C1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_568_/X ^ 0.02:0.03 v 0.04:0.04
+
+C1 -> X combinational
+  ^ -> ^ 0.08:0.08
+  v -> v 0.25:0.25
+
+_00e0a97417560000_p_Instance
+input_pin
+_569_/A ^ 0.38:0.38 v 0.18:0.18
+
+output_pin
+_569_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.24:0.24
+  v -> v 0.19:0.19
+
+input_pin
+_569_/B ^ 0.03:0.03 v 0.06:0.06
+
+output_pin
+_569_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.16:0.16
+
+input_pin
+_569_/C ^ 0.02:0.03 v 0.04:0.04
+
+output_pin
+_569_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_70e0a97417560000_p_Instance
+input_pin
+_570_/A ^ 0.31:0.31 v 0.13:0.13
+
+output_pin
+_570_/X ^ 0.03:0.03 v 0.06:0.06
+
+A -> X combinational
+  ^ -> ^ 0.18:0.18
+  v -> v 0.40:0.40
+
+input_pin
+_570_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_570_/X ^ 0.03:0.03 v 0.06:0.06
+
+B -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.34:0.34
+
+input_pin
+_570_/C ^ 0.24:0.24 v 0.10:0.10
+
+output_pin
+_570_/X ^ 0.03:0.03 v 0.06:0.06
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.33:0.33
+
+_e0e0a97417560000_p_Instance
+input_pin
+_571_/A ^ 0.29:0.29 v 0.13:0.13
+
+output_pin
+_571_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.20:0.20
+  v -> v 0.17:0.17
+
+input_pin
+_571_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_571_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.15:0.15
+
+_50e1a97417560000_p_Instance
+input_pin
+_572_/A ^ 0.08:0.08 v 0.05:0.05
+
+output_pin
+_572_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.14:0.14
+  v -> v 0.13:0.13
+
+input_pin
+_572_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_572_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.14:0.14
+
+_c0e1a97417560000_p_Instance
+input_pin
+_573_/A1 ^ 0.46:0.46 v 0.21:0.21
+
+output_pin
+_573_/X ^ 0.02:0.03 v 0.04:0.04
+
+A1 -> X combinational
+  ^ -> ^ 0.20:0.20
+  v -> v 0.37:0.37
+
+input_pin
+_573_/A2 ^ 0.06:0.06 v 0.04:0.04
+
+output_pin
+_573_/X ^ 0.02:0.03 v 0.04:0.04
+
+A2 -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.31:0.31
+
+input_pin
+_573_/B1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_573_/X ^ 0.02:0.03 v 0.04:0.04
+
+B1 -> X combinational
+  ^ -> ^ 0.08:0.08
+  v -> v 0.29:0.29
+
+input_pin
+_573_/C1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_573_/X ^ 0.02:0.03 v 0.04:0.04
+
+C1 -> X combinational
+  ^ -> ^ 0.08:0.08
+  v -> v 0.25:0.25
+
+_30e2a97417560000_p_Instance
+input_pin
+_574_/A ^ 0.38:0.38 v 0.18:0.18
+
+output_pin
+_574_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.24:0.24
+  v -> v 0.19:0.19
+
+input_pin
+_574_/B ^ 0.03:0.03 v 0.06:0.06
+
+output_pin
+_574_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.16:0.16
+
+input_pin
+_574_/C ^ 0.02:0.03 v 0.04:0.04
+
+output_pin
+_574_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_a0e2a97417560000_p_Instance
+input_pin
+_575_/A ^ 0.35:0.35 v 0.16:0.16
+
+output_pin
+_575_/X ^ 0.30:0.30 v 0.14:0.14
+
+A -> X combinational
+  ^ -> ^ 0.31:0.31
+  v -> v 0.23:0.23
+
+_10e3a97417560000_p_Instance
+input_pin
+_576_/A ^ 0.31:0.31 v 0.13:0.13
+
+output_pin
+_576_/X ^ 0.03:0.03 v 0.06:0.06
+
+A -> X combinational
+  ^ -> ^ 0.18:0.18
+  v -> v 0.40:0.40
+
+input_pin
+_576_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_576_/X ^ 0.03:0.03 v 0.06:0.06
+
+B -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.34:0.34
+
+input_pin
+_576_/C ^ 0.24:0.24 v 0.10:0.10
+
+output_pin
+_576_/X ^ 0.03:0.03 v 0.06:0.06
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.33:0.33
+
+_80e3a97417560000_p_Instance
+input_pin
+_577_/A ^ 0.09:0.09 v 0.05:0.05
+
+output_pin
+_577_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.14:0.14
+  v -> v 0.14:0.14
+
+input_pin
+_577_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_577_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.15:0.15
+
+_f0e3a97417560000_p_Instance
+input_pin
+_578_/A ^ 0.08:0.08 v 0.05:0.05
+
+output_pin
+_578_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.14:0.14
+  v -> v 0.13:0.13
+
+input_pin
+_578_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_578_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.14:0.14
+
+_60e4a97417560000_p_Instance
+input_pin
+_579_/A1 ^ 0.46:0.46 v 0.21:0.21
+
+output_pin
+_579_/X ^ 0.02:0.03 v 0.04:0.04
+
+A1 -> X combinational
+  ^ -> ^ 0.20:0.20
+  v -> v 0.37:0.37
+
+input_pin
+_579_/A2 ^ 0.06:0.06 v 0.04:0.04
+
+output_pin
+_579_/X ^ 0.02:0.03 v 0.04:0.04
+
+A2 -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.31:0.31
+
+input_pin
+_579_/B1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_579_/X ^ 0.02:0.03 v 0.04:0.04
+
+B1 -> X combinational
+  ^ -> ^ 0.08:0.08
+  v -> v 0.29:0.29
+
+input_pin
+_579_/C1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_579_/X ^ 0.02:0.03 v 0.04:0.04
+
+C1 -> X combinational
+  ^ -> ^ 0.08:0.08
+  v -> v 0.25:0.25
+
+_d0e4a97417560000_p_Instance
+input_pin
+_580_/A ^ 0.30:0.30 v 0.14:0.14
+
+output_pin
+_580_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.18:0.18
+
+input_pin
+_580_/B ^ 0.03:0.03 v 0.06:0.06
+
+output_pin
+_580_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.16:0.16
+
+input_pin
+_580_/C ^ 0.02:0.03 v 0.04:0.04
+
+output_pin
+_580_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_40e5a97417560000_p_Instance
+input_pin
+_581_/A ^ 0.31:0.31 v 0.13:0.13
+
+output_pin
+_581_/X ^ 0.03:0.03 v 0.06:0.06
+
+A -> X combinational
+  ^ -> ^ 0.18:0.18
+  v -> v 0.40:0.40
+
+input_pin
+_581_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_581_/X ^ 0.03:0.03 v 0.06:0.06
+
+B -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.34:0.34
+
+input_pin
+_581_/C ^ 0.24:0.24 v 0.10:0.10
+
+output_pin
+_581_/X ^ 0.03:0.03 v 0.06:0.06
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.33:0.33
+
+_b0e5a97417560000_p_Instance
+input_pin
+_582_/A ^ 0.09:0.09 v 0.05:0.05
+
+output_pin
+_582_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.14:0.14
+  v -> v 0.14:0.14
+
+input_pin
+_582_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_582_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.15:0.15
+
+_20e6a97417560000_p_Instance
+input_pin
+_583_/A ^ 0.08:0.08 v 0.05:0.05
+
+output_pin
+_583_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.14:0.14
+  v -> v 0.13:0.13
+
+input_pin
+_583_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_583_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.14:0.14
+
+_90e6a97417560000_p_Instance
+input_pin
+_584_/A1 ^ 0.46:0.46 v 0.21:0.21
+
+output_pin
+_584_/X ^ 0.02:0.03 v 0.04:0.04
+
+A1 -> X combinational
+  ^ -> ^ 0.20:0.20
+  v -> v 0.37:0.37
+
+input_pin
+_584_/A2 ^ 0.06:0.06 v 0.04:0.04
+
+output_pin
+_584_/X ^ 0.02:0.03 v 0.04:0.04
+
+A2 -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.31:0.31
+
+input_pin
+_584_/B1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_584_/X ^ 0.02:0.03 v 0.04:0.04
+
+B1 -> X combinational
+  ^ -> ^ 0.08:0.08
+  v -> v 0.29:0.29
+
+input_pin
+_584_/C1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_584_/X ^ 0.02:0.03 v 0.04:0.04
+
+C1 -> X combinational
+  ^ -> ^ 0.08:0.08
+  v -> v 0.25:0.25
+
+_00e7a97417560000_p_Instance
+input_pin
+_585_/A ^ 0.30:0.30 v 0.14:0.14
+
+output_pin
+_585_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.18:0.18
+
+input_pin
+_585_/B ^ 0.03:0.03 v 0.06:0.06
+
+output_pin
+_585_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.16:0.16
+
+input_pin
+_585_/C ^ 0.02:0.03 v 0.04:0.04
+
+output_pin
+_585_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_70e7a97417560000_p_Instance
+input_pin
+_586_/A ^ 0.29:0.29 v 0.13:0.13
+
+output_pin
+_586_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.20:0.20
+  v -> v 0.17:0.17
+
+input_pin
+_586_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_586_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.15:0.15
+
+_e0e7a97417560000_p_Instance
+input_pin
+_587_/A ^ 0.46:0.46 v 0.21:0.21
+
+output_pin
+_587_/X ^ 0.04:0.05 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.21:0.21
+
+input_pin
+_587_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_587_/X ^ 0.04:0.05 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.14:0.14
+
+_50e8a97417560000_p_Instance
+input_pin
+_588_/A1 ^ 0.45:0.45 v 0.20:0.20
+
+output_pin
+_588_/X ^ 0.02:0.03 v 0.04:0.04
+
+A1 -> X combinational
+  ^ -> ^ 0.20:0.20
+  v -> v 0.36:0.36
+
+input_pin
+_588_/A2 ^ 0.09:0.09 v 0.05:0.05
+
+output_pin
+_588_/X ^ 0.02:0.03 v 0.04:0.04
+
+A2 -> X combinational
+  ^ -> ^ 0.12:0.12
+  v -> v 0.32:0.32
+
+input_pin
+_588_/B1 ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_588_/X ^ 0.02:0.03 v 0.04:0.04
+
+B1 -> X combinational
+  ^ -> ^ 0.08:0.08
+  v -> v 0.29:0.29
+
+input_pin
+_588_/C1 ^ 0.04:0.05 v 0.03:0.03
+
+output_pin
+_588_/X ^ 0.02:0.03 v 0.04:0.04
+
+C1 -> X combinational
+  ^ -> ^ 0.08:0.08
+  v -> v 0.25:0.25
+
+_c0e8a97417560000_p_Instance
+input_pin
+_589_/A ^ 0.31:0.31 v 0.13:0.13
+
+output_pin
+_589_/X ^ 0.03:0.03 v 0.06:0.06
+
+A -> X combinational
+  ^ -> ^ 0.18:0.18
+  v -> v 0.40:0.40
+
+input_pin
+_589_/B ^ 0.03:0.03 v 0.03:0.03
+
+output_pin
+_589_/X ^ 0.03:0.03 v 0.06:0.06
+
+B -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.34:0.34
+
+input_pin
+_589_/C ^ 0.24:0.24 v 0.10:0.10
+
+output_pin
+_589_/X ^ 0.03:0.03 v 0.06:0.06
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.33:0.33
+
+_30e9a97417560000_p_Instance
+input_pin
+_590_/A ^ 0.30:0.30 v 0.14:0.14
+
+output_pin
+_590_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.18:0.18
+
+input_pin
+_590_/B ^ 0.02:0.03 v 0.04:0.04
+
+output_pin
+_590_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.15:0.15
+
+input_pin
+_590_/C ^ 0.03:0.03 v 0.06:0.06
+
+output_pin
+_590_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.17:0.17
+
+_a0e9a97417560000_p_Instance
+input_pin
+_591_/A ^ 0.35:0.35 v 0.16:0.16
+
+output_pin
+_591_/Y ^ 0.06:0.06 v 0.07:0.07
+
+A -> Y combinational
+  ^ -> v 0.06:0.06
+  v -> ^ 0.11:0.11
+
+_10eaa97417560000_p_Instance
+input_pin
+_592_/A ^ 0.03:0.03 v 0.03:0.03
+
+output_pin
+_592_/X ^ 0.37:0.37 v 0.17:0.17
+
+A -> X combinational
+  ^ -> ^ 0.30:0.30
+  v -> v 0.19:0.19
+
+_80eaa97417560000_p_Instance
+input_pin
+_593_/A ^ 0.03:0.03 v 0.03:0.03
+
+output_pin
+_593_/X ^ 0.25:0.25 v 0.11:0.11
+
+A -> X combinational
+  ^ -> ^ 0.21:0.21
+  v -> v 0.15:0.15
+
+_f0eaa97417560000_p_Instance
+input_pin
+_594_/A ^ 0.05:0.05 v 0.04:0.04
+
+output_pin
+_594_/X ^ 0.05:0.05 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.18:0.18
+  v -> v 0.13:0.13
+
+input_pin
+_594_/B ^ 0.11:0.11 v 0.06:0.06
+
+output_pin
+_594_/X ^ 0.05:0.05 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.21:0.21
+  v -> v 0.16:0.16
+
+input_pin
+_594_/C ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_594_/X ^ 0.05:0.05 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.20:0.20
+  v -> v 0.16:0.16
+
+input_pin
+_594_/D ^ 0.10:0.10 v 0.06:0.06
+
+output_pin
+_594_/X ^ 0.05:0.05 v 0.03:0.03
+
+D -> X combinational
+  ^ -> ^ 0.22:0.22
+  v -> v 0.18:0.18
+
+_60eba97417560000_p_Instance
+input_pin
+_595_/A ^ 0.05:0.05 v 0.03:0.03
+
+output_pin
+_595_/X ^ 0.13:0.13 v 0.06:0.06
+
+A -> X combinational
+  ^ -> ^ 0.17:0.17
+  v -> v 0.16:0.17
+
+_d0eba97417560000_p_Instance
+input_pin
+_596_/A1 ^ 0.37:0.37 v 0.17:0.17
+
+output_pin
+_596_/Y ^ 0.11:0.18 v 0.03:0.13
+
+A1 -> Y combinational
+  ^ -> v 0.17:0.17
+  v -> ^ 0.20:0.20
+
+input_pin
+_596_/A2 ^ 0.25:0.25 v 0.11:0.11
+
+output_pin
+_596_/Y ^ 0.11:0.18 v 0.03:0.13
+
+A2 -> Y combinational
+  ^ -> v 0.16:0.16
+  v -> ^ 0.21:0.21
+
+input_pin
+_596_/A3 ^ 0.06:0.06 v 0.04:0.04
+
+output_pin
+_596_/Y ^ 0.11:0.18 v 0.03:0.13
+
+A3 -> Y combinational
+  ^ -> v 0.12:0.12
+  v -> ^ 0.21:0.21
+
+input_pin
+_596_/A4 ^ 0.13:0.13 v 0.06:0.06
+
+output_pin
+_596_/Y ^ 0.11:0.18 v 0.03:0.13
+
+A4 -> Y combinational
+  ^ -> v 0.14:0.14
+  v -> ^ 0.24:0.24
+
+input_pin
+_596_/B1 ^ 0.06:0.06 v 0.07:0.07
+
+output_pin
+_596_/Y ^ 0.11:0.18 v 0.03:0.13
+
+B1 -> Y combinational
+  ^ -> v 0.04:0.04
+  v -> ^ 0.20:0.20
+
+_40eca97417560000_p_Instance
+input_pin
+_597_/A1_N ^ 0.45:0.45 v 0.20:0.20
+
+output_pin
+_597_/X ^ 0.02:0.03 v 0.03:0.03
+
+A1_N -> X combinational
+  ^ -> v 0.25:0.25
+  v -> ^ 0.26:0.26
+
+input_pin
+_597_/A2_N ^ 0.06:0.06 v 0.07:0.07
+
+output_pin
+_597_/X ^ 0.02:0.03 v 0.03:0.03
+
+A2_N -> X combinational
+  ^ -> v 0.20:0.20
+  v -> ^ 0.19:0.19
+
+input_pin
+_597_/B1 ^ 0.11:0.18 v 0.03:0.13
+
+output_pin
+_597_/X ^ 0.02:0.03 v 0.03:0.03
+
+B1 -> X combinational
+  ^ -> ^ 0.12:0.14
+  v -> v 0.20:0.24
+
+input_pin
+_597_/B2 ^ 0.10:0.10 v 0.06:0.06
+
+output_pin
+_597_/X ^ 0.02:0.03 v 0.03:0.03
+
+B2 -> X combinational
+  ^ -> ^ 0.12:0.12
+  v -> v 0.19:0.19
+
+_b0eca97417560000_p_Instance
+input_pin
+_598_/A ^ 0.11:0.11 v 0.06:0.06
+
+output_pin
+_598_/X ^ 0.09:0.09 v 0.04:0.05
+
+A -> X combinational
+  ^ -> ^ 0.25:0.25
+  v -> v 0.17:0.17
+
+input_pin
+_598_/B ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_598_/X ^ 0.09:0.09 v 0.04:0.05
+
+B -> X combinational
+  ^ -> ^ 0.24:0.24
+  v -> v 0.18:0.18
+
+input_pin
+_598_/C ^ 0.03:0.03 v 0.02:0.02
+
+output_pin
+_598_/X ^ 0.09:0.09 v 0.04:0.05
+
+C -> X combinational
+  ^ -> ^ 0.24:0.24
+  v -> v 0.19:0.19
+
+input_pin
+_598_/D ^ 0.09:0.09 v 0.05:0.05
+
+output_pin
+_598_/X ^ 0.09:0.09 v 0.04:0.05
+
+D -> X combinational
+  ^ -> ^ 0.26:0.26
+  v -> v 0.21:0.21
+
+_20eda97417560000_p_Instance
+input_pin
+_599_/A ^ 0.09:0.09 v 0.04:0.05
+
+output_pin
+_599_/X ^ 0.31:0.31 v 0.13:0.13
+
+A -> X combinational
+  ^ -> ^ 0.27:0.27
+  v -> v 0.17:0.17
+
+_90eda97417560000_p_Instance
+input_pin
+_600_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_600_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_600_/B ^ 0.31:0.31 v 0.13:0.13
+
+output_pin
+_600_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.17:0.17
+  v -> v 0.25:0.25
+
+_00eea97417560000_p_Instance
+input_pin
+_601_/A ^ 0.09:0.09 v 0.05:0.05
+
+output_pin
+_601_/Y ^ 0.02:0.02 v 0.02:0.02
+
+A -> Y combinational
+  ^ -> v 0.03:0.03
+  v -> ^ 0.05:0.05
+
+_70eea97417560000_p_Instance
+input_pin
+_602_/A ^ 0.03:0.03 v 0.03:0.03
+
+output_pin
+_602_/X ^ 0.07:0.07 v 0.11:0.11
+
+A -> X combinational
+  ^ -> ^ 0.14:0.14
+  v -> v 0.56:0.56
+
+input_pin
+_602_/B ^ 0.10:0.10 v 0.05:0.05
+
+output_pin
+_602_/X ^ 0.07:0.07 v 0.11:0.11
+
+B -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.55:0.55
+
+input_pin
+_602_/C ^ 0.10:0.10 v 0.06:0.06
+
+output_pin
+_602_/X ^ 0.07:0.07 v 0.11:0.11
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.52:0.52
+
+input_pin
+_602_/D ^ 0.02:0.02 v 0.02:0.02
+
+output_pin
+_602_/X ^ 0.07:0.07 v 0.11:0.11
+
+D -> X combinational
+  ^ -> ^ 0.13:0.13
+  v -> v 0.44:0.44
+
+_e0eea97417560000_p_Instance
+input_pin
+_603_/A ^ 0.07:0.07 v 0.11:0.11
+
+output_pin
+_603_/X ^ 0.08:0.08 v 0.05:0.05
+
+A -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.18:0.18
+
+_50efa97417560000_p_Instance
+input_pin
+_604_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_604_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_604_/B ^ 0.08:0.08 v 0.05:0.05
+
+output_pin
+_604_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.22:0.22
+
+_c0efa97417560000_p_Instance
+input_pin
+_605_/A ^ 0.30:0.30 v 0.14:0.14
+
+output_pin
+_605_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.18:0.18
+
+input_pin
+_605_/B ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_605_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.15:0.15
+
+input_pin
+_605_/C ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_605_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_30f0a97417560000_p_Instance
+input_pin
+_606_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_606_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_606_/B ^ 0.31:0.31 v 0.13:0.13
+
+output_pin
+_606_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.17:0.17
+  v -> v 0.25:0.25
+
+_a0f0a97417560000_p_Instance
+input_pin
+_607_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_607_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_607_/B ^ 0.08:0.08 v 0.05:0.05
+
+output_pin
+_607_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.22:0.22
+
+_10f1a97417560000_p_Instance
+input_pin
+_608_/A ^ 0.30:0.30 v 0.14:0.14
+
+output_pin
+_608_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.18:0.18
+
+input_pin
+_608_/B ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_608_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.15:0.15
+
+input_pin
+_608_/C ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_608_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_80f1a97417560000_p_Instance
+input_pin
+_609_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_609_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_609_/B ^ 0.31:0.31 v 0.13:0.13
+
+output_pin
+_609_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.17:0.17
+  v -> v 0.25:0.25
+
+_f0f1a97417560000_p_Instance
+input_pin
+_610_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_610_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_610_/B ^ 0.08:0.08 v 0.05:0.05
+
+output_pin
+_610_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.22:0.22
+
+_60f2a97417560000_p_Instance
+input_pin
+_611_/A ^ 0.30:0.30 v 0.14:0.14
+
+output_pin
+_611_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.18:0.18
+
+input_pin
+_611_/B ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_611_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.15:0.15
+
+input_pin
+_611_/C ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_611_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_d0f2a97417560000_p_Instance
+input_pin
+_612_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_612_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_612_/B ^ 0.31:0.31 v 0.13:0.13
+
+output_pin
+_612_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.17:0.17
+  v -> v 0.25:0.25
+
+_40f3a97417560000_p_Instance
+input_pin
+_613_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_613_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_613_/B ^ 0.08:0.08 v 0.05:0.05
+
+output_pin
+_613_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.22:0.22
+
+_b0f3a97417560000_p_Instance
+input_pin
+_614_/A ^ 0.30:0.30 v 0.14:0.14
+
+output_pin
+_614_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.18:0.18
+
+input_pin
+_614_/B ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_614_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.15:0.15
+
+input_pin
+_614_/C ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_614_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_20f4a97417560000_p_Instance
+input_pin
+_615_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_615_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_615_/B ^ 0.31:0.31 v 0.13:0.13
+
+output_pin
+_615_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.17:0.17
+  v -> v 0.25:0.25
+
+_90f4a97417560000_p_Instance
+input_pin
+_616_/A ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_616_/X ^ 0.03:0.03 v 0.04:0.04
+
+A -> X combinational
+  ^ -> ^ 0.10:0.10
+  v -> v 0.23:0.23
+
+input_pin
+_616_/B ^ 0.08:0.08 v 0.05:0.05
+
+output_pin
+_616_/X ^ 0.03:0.03 v 0.04:0.04
+
+B -> X combinational
+  ^ -> ^ 0.11:0.11
+  v -> v 0.22:0.22
+
+_00f5a97417560000_p_Instance
+input_pin
+_617_/A ^ 0.30:0.30 v 0.14:0.14
+
+output_pin
+_617_/X ^ 0.04:0.04 v 0.03:0.03
+
+A -> X combinational
+  ^ -> ^ 0.23:0.23
+  v -> v 0.18:0.18
+
+input_pin
+_617_/B ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_617_/X ^ 0.04:0.04 v 0.03:0.03
+
+B -> X combinational
+  ^ -> ^ 0.15:0.15
+  v -> v 0.15:0.15
+
+input_pin
+_617_/C ^ 0.03:0.03 v 0.04:0.04
+
+output_pin
+_617_/X ^ 0.04:0.04 v 0.03:0.03
+
+C -> X combinational
+  ^ -> ^ 0.16:0.16
+  v -> v 0.16:0.16
+
+_70f5a97417560000_p_Instance
+input_pin
+_618_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_618_/Q ^ 0.03:0.03 v 0.03:0.03
+
+
+input_pin
+_618_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_618_/Q ^ 0.03:0.03 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.31:0.31
+  ^ -> v 0.31:0.31
+
+_e0f5a97417560000_p_Instance
+input_pin
+_619_/D ^ 0.03:0.03 v 0.02:0.03
+
+output_pin
+_619_/Q ^ 0.03:0.03 v 0.03:0.03
+
+
+input_pin
+_619_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_619_/Q ^ 0.03:0.03 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.31:0.31
+  ^ -> v 0.31:0.31
+
+_50f6a97417560000_p_Instance
+input_pin
+_620_/D ^ 0.03:0.03 v 0.03:0.03
+
+output_pin
+_620_/Q ^ 0.07:0.07 v 0.05:0.05
+
+
+input_pin
+_620_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_620_/Q ^ 0.07:0.07 v 0.05:0.05
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.35:0.35
+  ^ -> v 0.34:0.34
+
+_c0f6a97417560000_p_Instance
+input_pin
+_621_/D ^ 0.02:0.03 v 0.03:0.03
+
+output_pin
+_621_/Q ^ 0.03:0.03 v 0.03:0.03
+
+
+input_pin
+_621_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_621_/Q ^ 0.03:0.03 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.31:0.31
+  ^ -> v 0.31:0.31
+
+_30f7a97417560000_p_Instance
+input_pin
+_622_/D ^ 0.03:0.03 v 0.03:0.03
+
+output_pin
+_622_/Q ^ 0.03:0.03 v 0.03:0.03
+
+
+input_pin
+_622_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_622_/Q ^ 0.03:0.03 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.31:0.31
+  ^ -> v 0.31:0.31
+
+_a0f7a97417560000_p_Instance
+input_pin
+_623_/D ^ 0.03:0.03 v 0.03:0.03
+
+output_pin
+_623_/Q ^ 0.03:0.03 v 0.03:0.03
+
+
+input_pin
+_623_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_623_/Q ^ 0.03:0.03 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.31:0.31
+  ^ -> v 0.31:0.31
+
+_10f8a97417560000_p_Instance
+input_pin
+_624_/D ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_624_/Q ^ 0.03:0.03 v 0.03:0.03
+
+
+input_pin
+_624_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_624_/Q ^ 0.03:0.03 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.30:0.30
+  ^ -> v 0.30:0.30
+
+_80f8a97417560000_p_Instance
+input_pin
+_625_/D ^ 0.02:0.02 v 0.03:0.03
+
+output_pin
+_625_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_625_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_625_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_f0f8a97417560000_p_Instance
+input_pin
+_626_/D ^ 0.02:0.02 v 0.03:0.03
+
+output_pin
+_626_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_626_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_626_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_60f9a97417560000_p_Instance
+input_pin
+_627_/D ^ 0.02:0.02 v 0.03:0.03
+
+output_pin
+_627_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_627_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_627_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_d0f9a97417560000_p_Instance
+input_pin
+_628_/D ^ 0.02:0.02 v 0.03:0.03
+
+output_pin
+_628_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_628_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_628_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_40faa97417560000_p_Instance
+input_pin
+_629_/D ^ 0.02:0.02 v 0.03:0.03
+
+output_pin
+_629_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_629_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_629_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_b0faa97417560000_p_Instance
+input_pin
+_630_/D ^ 0.02:0.02 v 0.03:0.03
+
+output_pin
+_630_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_630_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_630_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_20fba97417560000_p_Instance
+input_pin
+_631_/D ^ 0.02:0.02 v 0.03:0.03
+
+output_pin
+_631_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_631_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_631_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_90fba97417560000_p_Instance
+input_pin
+_632_/D ^ 0.02:0.02 v 0.03:0.03
+
+output_pin
+_632_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_632_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_632_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_00fca97417560000_p_Instance
+input_pin
+_633_/D ^ 0.02:0.02 v 0.03:0.03
+
+output_pin
+_633_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_633_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_633_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_70fca97417560000_p_Instance
+input_pin
+_634_/D ^ 0.02:0.02 v 0.03:0.03
+
+output_pin
+_634_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_634_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_634_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_e0fca97417560000_p_Instance
+input_pin
+_635_/D ^ 0.02:0.03 v 0.03:0.03
+
+output_pin
+_635_/Q ^ 0.03:0.03 v 0.03:0.03
+
+
+input_pin
+_635_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_635_/Q ^ 0.03:0.03 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.31:0.31
+  ^ -> v 0.31:0.31
+
+_50fda97417560000_p_Instance
+input_pin
+_636_/D ^ 0.02:0.02 v 0.03:0.03
+
+output_pin
+_636_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_636_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_636_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_c0fda97417560000_p_Instance
+input_pin
+_637_/D ^ 0.02:0.02 v 0.03:0.03
+
+output_pin
+_637_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_637_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_637_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_30fea97417560000_p_Instance
+input_pin
+_638_/D ^ 0.02:0.02 v 0.03:0.03
+
+output_pin
+_638_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_638_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_638_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_a0fea97417560000_p_Instance
+input_pin
+_639_/D ^ 0.02:0.02 v 0.03:0.03
+
+output_pin
+_639_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_639_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_639_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_10ffa97417560000_p_Instance
+input_pin
+_640_/D ^ 0.02:0.02 v 0.03:0.03
+
+output_pin
+_640_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_640_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_640_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_80ffa97417560000_p_Instance
+input_pin
+_641_/D ^ 0.02:0.02 v 0.03:0.03
+
+output_pin
+_641_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_641_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_641_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_f0ffa97417560000_p_Instance
+input_pin
+_642_/D ^ 0.02:0.02 v 0.03:0.03
+
+output_pin
+_642_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_642_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_642_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_6000aa7417560000_p_Instance
+input_pin
+_643_/D ^ 0.02:0.02 v 0.03:0.03
+
+output_pin
+_643_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_643_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_643_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_d000aa7417560000_p_Instance
+input_pin
+_644_/D ^ 0.02:0.03 v 0.03:0.03
+
+output_pin
+_644_/Q ^ 0.05:0.05 v 0.04:0.04
+
+
+input_pin
+_644_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_644_/Q ^ 0.05:0.05 v 0.04:0.04
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_4001aa7417560000_p_Instance
+input_pin
+_645_/D ^ 0.02:0.03 v 0.03:0.03
+
+output_pin
+_645_/Q ^ 0.05:0.05 v 0.04:0.04
+
+
+input_pin
+_645_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_645_/Q ^ 0.05:0.05 v 0.04:0.04
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_b001aa7417560000_p_Instance
+input_pin
+_646_/D ^ 0.02:0.03 v 0.03:0.03
+
+output_pin
+_646_/Q ^ 0.05:0.05 v 0.04:0.04
+
+
+input_pin
+_646_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_646_/Q ^ 0.05:0.05 v 0.04:0.04
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_2002aa7417560000_p_Instance
+input_pin
+_647_/D ^ 0.02:0.03 v 0.03:0.03
+
+output_pin
+_647_/Q ^ 0.05:0.05 v 0.04:0.04
+
+
+input_pin
+_647_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_647_/Q ^ 0.05:0.05 v 0.04:0.04
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_9002aa7417560000_p_Instance
+input_pin
+_648_/D ^ 0.02:0.03 v 0.03:0.03
+
+output_pin
+_648_/Q ^ 0.05:0.05 v 0.04:0.04
+
+
+input_pin
+_648_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_648_/Q ^ 0.05:0.05 v 0.04:0.04
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_0003aa7417560000_p_Instance
+input_pin
+_649_/D ^ 0.02:0.03 v 0.03:0.03
+
+output_pin
+_649_/Q ^ 0.05:0.05 v 0.04:0.04
+
+
+input_pin
+_649_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_649_/Q ^ 0.05:0.05 v 0.04:0.04
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_7003aa7417560000_p_Instance
+input_pin
+_650_/D ^ 0.02:0.03 v 0.03:0.03
+
+output_pin
+_650_/Q ^ 0.05:0.05 v 0.04:0.04
+
+
+input_pin
+_650_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_650_/Q ^ 0.05:0.05 v 0.04:0.04
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_e003aa7417560000_p_Instance
+input_pin
+_651_/D ^ 0.02:0.03 v 0.03:0.03
+
+output_pin
+_651_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_651_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_651_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_5004aa7417560000_p_Instance
+input_pin
+_652_/D ^ 0.02:0.02 v 0.02:0.03
+
+output_pin
+_652_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_652_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_652_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_c004aa7417560000_p_Instance
+input_pin
+_653_/D ^ 0.04:0.04 v 0.02:0.03
+
+output_pin
+_653_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_653_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_653_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.31:0.31
+  ^ -> v 0.31:0.31
+
+_3005aa7417560000_p_Instance
+input_pin
+_654_/D ^ 0.04:0.04 v 0.02:0.03
+
+output_pin
+_654_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_654_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_654_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.31:0.31
+  ^ -> v 0.31:0.31
+
+_a005aa7417560000_p_Instance
+input_pin
+_655_/D ^ 0.04:0.04 v 0.02:0.03
+
+output_pin
+_655_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_655_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_655_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.31:0.31
+  ^ -> v 0.31:0.31
+
+_1006aa7417560000_p_Instance
+input_pin
+_656_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_656_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_656_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_656_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.31:0.31
+  ^ -> v 0.31:0.31
+
+_8006aa7417560000_p_Instance
+input_pin
+_657_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_657_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_657_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_657_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.31:0.31
+  ^ -> v 0.31:0.31
+
+_f006aa7417560000_p_Instance
+input_pin
+_658_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_658_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_658_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_658_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.31:0.31
+  ^ -> v 0.31:0.31
+
+_6007aa7417560000_p_Instance
+input_pin
+_659_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_659_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_659_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_659_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.31:0.31
+  ^ -> v 0.31:0.31
+
+_d007aa7417560000_p_Instance
+input_pin
+_660_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_660_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_660_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_660_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.31:0.31
+  ^ -> v 0.31:0.31
+
+_4008aa7417560000_p_Instance
+input_pin
+_661_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_661_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_661_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_661_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.31:0.31
+  ^ -> v 0.31:0.31
+
+_b008aa7417560000_p_Instance
+input_pin
+_662_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_662_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_662_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_662_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.31:0.31
+  ^ -> v 0.31:0.31
+
+_2009aa7417560000_p_Instance
+input_pin
+_663_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_663_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_663_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_663_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.31:0.31
+  ^ -> v 0.31:0.31
+
+_9009aa7417560000_p_Instance
+input_pin
+_664_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_664_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_664_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_664_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.31:0.31
+  ^ -> v 0.31:0.31
+
+_000aaa7417560000_p_Instance
+input_pin
+_665_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_665_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_665_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_665_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.31:0.31
+  ^ -> v 0.31:0.31
+
+_700aaa7417560000_p_Instance
+input_pin
+_666_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_666_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_666_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_666_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.31:0.31
+  ^ -> v 0.31:0.31
+
+_e00aaa7417560000_p_Instance
+input_pin
+_667_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_667_/Q ^ 0.03:0.03 v 0.03:0.03
+
+
+input_pin
+_667_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_667_/Q ^ 0.03:0.03 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.31:0.31
+  ^ -> v 0.31:0.31
+
+_500baa7417560000_p_Instance
+input_pin
+_668_/D ^ 0.02:0.03 v 0.03:0.03
+
+output_pin
+_668_/Q ^ 0.03:0.03 v 0.03:0.03
+
+
+input_pin
+_668_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_668_/Q ^ 0.03:0.03 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.31:0.31
+  ^ -> v 0.31:0.31
+
+_c00baa7417560000_p_Instance
+input_pin
+_669_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_669_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_669_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_669_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_300caa7417560000_p_Instance
+input_pin
+_670_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_670_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_670_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_670_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_a00caa7417560000_p_Instance
+input_pin
+_671_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_671_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_671_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_671_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_100daa7417560000_p_Instance
+input_pin
+_672_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_672_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_672_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_672_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_800daa7417560000_p_Instance
+input_pin
+_673_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_673_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_673_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_673_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_f00daa7417560000_p_Instance
+input_pin
+_674_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_674_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_674_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_674_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_600eaa7417560000_p_Instance
+input_pin
+_675_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_675_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_675_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_675_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_d00eaa7417560000_p_Instance
+input_pin
+_676_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_676_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_676_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_676_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_400faa7417560000_p_Instance
+input_pin
+_677_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_677_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_677_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_677_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.31:0.31
+  ^ -> v 0.31:0.31
+
+_b00faa7417560000_p_Instance
+input_pin
+_678_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_678_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_678_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_678_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.31:0.31
+  ^ -> v 0.31:0.31
+
+_2010aa7417560000_p_Instance
+input_pin
+_679_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_679_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_679_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_679_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.31:0.31
+  ^ -> v 0.31:0.31
+
+_9010aa7417560000_p_Instance
+input_pin
+_680_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_680_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_680_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_680_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.31:0.31
+  ^ -> v 0.31:0.31
+
+_0011aa7417560000_p_Instance
+input_pin
+_681_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_681_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_681_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_681_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.31:0.31
+  ^ -> v 0.31:0.31
+
+_7011aa7417560000_p_Instance
+input_pin
+_682_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_682_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_682_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_682_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.31:0.31
+  ^ -> v 0.31:0.31
+
+_e011aa7417560000_p_Instance
+input_pin
+_683_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_683_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_683_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_683_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.31:0.31
+  ^ -> v 0.31:0.31
+
+_5012aa7417560000_p_Instance
+input_pin
+_684_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_684_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_684_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_684_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.31:0.31
+  ^ -> v 0.31:0.31
+
+_c012aa7417560000_p_Instance
+input_pin
+_685_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_685_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_685_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_685_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_3013aa7417560000_p_Instance
+input_pin
+_686_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_686_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_686_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_686_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_a013aa7417560000_p_Instance
+input_pin
+_687_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_687_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_687_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_687_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_90e6ab7417560000_p_Instance
+input_pin
+_688_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_688_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_688_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_688_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_00e7ab7417560000_p_Instance
+input_pin
+_689_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_689_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_689_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_689_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_70e7ab7417560000_p_Instance
+input_pin
+_690_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_690_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_690_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_690_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_e0e7ab7417560000_p_Instance
+input_pin
+_691_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_691_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_691_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_691_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_50e8ab7417560000_p_Instance
+input_pin
+_692_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_692_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_692_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_692_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_c0e8ab7417560000_p_Instance
+input_pin
+_693_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_693_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_693_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_693_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_30e9ab7417560000_p_Instance
+input_pin
+_694_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_694_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_694_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_694_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_a0e9ab7417560000_p_Instance
+input_pin
+_695_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_695_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_695_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_695_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_10eaab7417560000_p_Instance
+input_pin
+_696_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_696_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_696_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_696_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_80eaab7417560000_p_Instance
+input_pin
+_697_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_697_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_697_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_697_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_f0eaab7417560000_p_Instance
+input_pin
+_698_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_698_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_698_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_698_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_60ebab7417560000_p_Instance
+input_pin
+_699_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_699_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_699_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_699_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.32:0.32
+  ^ -> v 0.32:0.32
+
+_d0ebab7417560000_p_Instance
+input_pin
+_700_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_700_/Q ^ 0.04:0.04 v 0.03:0.03
+
+
+input_pin
+_700_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_700_/Q ^ 0.04:0.04 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.31:0.31
+  ^ -> v 0.31:0.31
+
+_40ecab7417560000_p_Instance
+input_pin
+_701_/D ^ 0.05:0.05 v 0.02:0.03
+
+output_pin
+_701_/Q ^ 0.05:0.05 v 0.04:0.04
+
+
+input_pin
+_701_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_701_/Q ^ 0.05:0.05 v 0.04:0.04
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.33:0.33
+  ^ -> v 0.32:0.32
+
+_b0ecab7417560000_p_Instance
+input_pin
+_702_/D ^ 0.04:0.04 v 0.03:0.03
+
+output_pin
+_702_/Q ^ 0.03:0.03 v 0.03:0.03
+
+
+input_pin
+_702_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_702_/Q ^ 0.03:0.03 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.31:0.31
+  ^ -> v 0.31:0.31
+
+_20edab7417560000_p_Instance
+input_pin
+_703_/D ^ 0.09:0.10 v 0.02:0.03
+
+output_pin
+_703_/Q ^ 0.03:0.03 v 0.03:0.03
+
+
+input_pin
+_703_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_703_/Q ^ 0.03:0.03 v 0.03:0.03
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.31:0.31
+  ^ -> v 0.31:0.31
+
+_90edab7417560000_p_Instance
+input_pin
+_704_/D ^ 0.02:0.03 v 0.02:0.03
+
+output_pin
+_704_/Q ^ 0.06:0.06 v 0.04:0.04
+
+
+input_pin
+_704_/CLK ^ 0.00:0.00 v 0.00:0.00
+
+output_pin
+_704_/Q ^ 0.06:0.06 v 0.04:0.04
+
+CLK -> Q Reg Clk to Q
+  ^ -> ^ 0.33:0.33
+  ^ -> v 0.33:0.33
+
+Delay report saved to cell_internal_delays.txt

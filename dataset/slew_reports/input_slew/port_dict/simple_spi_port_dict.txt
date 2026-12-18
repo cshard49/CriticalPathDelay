@@ -1,0 +1,16 @@
+clk_i
+cyc_i
+miso_i
+rst_i
+stb_i
+we_i
+adr_i[1]
+adr_i[0]
+dat_i[7]
+dat_i[6]
+dat_i[5]
+dat_i[4]
+dat_i[3]
+dat_i[2]
+dat_i[1]
+dat_i[0]

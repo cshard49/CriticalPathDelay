@@ -1,0 +1,15 @@
+TxValid_i
+clk
+phy_tx_mode
+rst
+rxd
+rxdn
+rxdp
+DataOut_i[7]
+DataOut_i[6]
+DataOut_i[5]
+DataOut_i[4]
+DataOut_i[3]
+DataOut_i[2]
+DataOut_i[1]
+DataOut_i[0]

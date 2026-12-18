@@ -1,0 +1,8 @@
+,pin_name,number
+clk,clk,2
+we_in,we_in,3
+ce_in,ce_in,4
+rd_out,rd_out,5
+addr_in,addr_in,6
+wd_in,wd_in,7
+w_mask_in,w_mask_in,8

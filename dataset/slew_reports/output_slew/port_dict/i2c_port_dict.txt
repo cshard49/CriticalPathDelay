@@ -1,0 +1,14 @@
+scl_pad_o
+scl_padoen_o
+sda_pad_o
+sda_padoen_o
+wb_ack_o
+wb_inta_o
+wb_dat_o[7]
+wb_dat_o[6]
+wb_dat_o[5]
+wb_dat_o[4]
+wb_dat_o[3]
+wb_dat_o[2]
+wb_dat_o[1]
+wb_dat_o[0]

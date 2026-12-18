@@ -1,0 +1,12 @@
+,pin_name,number
+din0,din0,2
+dout0,dout0,3
+addr0,addr0,4
+wmask0,wmask0,5
+csb0,csb0,6
+web0,web0,7
+clk0,clk0,8
+dout1,dout1,9
+addr1,addr1,10
+csb1,csb1,11
+clk1,clk1,12

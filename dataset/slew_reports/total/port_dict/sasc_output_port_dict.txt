@@ -1,0 +1,12 @@
+empty_o
+full_o
+rts_o
+txd_o
+dout_o[7]
+dout_o[6]
+dout_o[5]
+dout_o[4]
+dout_o[3]
+dout_o[2]
+dout_o[1]
+dout_o[0]
